@@ -34,7 +34,7 @@ const config: ExpoConfig = {
     ['expo-splash-screen', { image: './assets/splash-icon.png', imageWidth: 160, backgroundColor: '#0B6BCB' }],
   ],
   experiments: { typedRoutes: false },
-  extra: { eas: { projectId: process.env.EAS_PROJECT_ID } },
+  extra: { eas: { projectId: "af5fea2e-f58c-49c3-a73c-ba9f0485ecc7" } },
 };
 
 export default config;
