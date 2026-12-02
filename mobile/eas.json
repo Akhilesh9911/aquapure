@@ -1,0 +1,20 @@
+{
+  "cli": { "appVersionSource": "local" },
+  "build": {
+    "development": { "developmentClient": true, "distribution": "internal" },
+    "preview": {
+      "distribution": "internal",
+      "android": { "buildType": "apk" },
+      "env": {
+        "EXPO_PUBLIC_FIREBASE_API_KEY": "REPLACE_ME",
+        "EXPO_PUBLIC_FIREBASE_AUTH_DOMAIN": "REPLACE_ME.firebaseapp.com",
+        "EXPO_PUBLIC_FIREBASE_PROJECT_ID": "REPLACE_ME",
+        "EXPO_PUBLIC_FIREBASE_STORAGE_BUCKET": "REPLACE_ME.firebasestorage.app",
+        "EXPO_PUBLIC_FIREBASE_MESSAGING_SENDER_ID": "REPLACE_ME",
+        "EXPO_PUBLIC_FIREBASE_APP_ID": "REPLACE_ME",
+        "EXPO_PUBLIC_API_BASE_URL": "https://REPLACE_ME.vercel.app"
+      }
+    },
+    "production": { "android": { "buildType": "app-bundle" } }
+  }
+}
