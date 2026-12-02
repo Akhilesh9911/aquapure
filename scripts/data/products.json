@@ -1,0 +1,1518 @@
+[
+  {
+    "id": "aqp-ro-uv-elite-9l",
+    "name": "AquaPure RO+UV Elite 9L",
+    "slug": "aquapure-ro-uv-elite-9l",
+    "category": "purifier",
+    "brand": "AquaPure",
+    "description": "7-stage RO+UV+UF purification that removes dissolved salts, bacteria and viruses. Ideal for borewell and tanker water with TDS up to 2000 ppm.",
+    "features": [
+      "7-stage RO + UV + UF purification",
+      "9 L storage tank",
+      "Handles TDS up to 2000 ppm",
+      "Mineral retention cartridge",
+      "Filter-change alert"
+    ],
+    "price": 15999,
+    "mrp": 21999,
+    "stock": 106,
+    "rating": 4.0,
+    "reviews": 1166,
+    "warrantyMonths": 12,
+    "active": true,
+    "imageUrl": "",
+    "imagePrompt": "Professional product photo of a sleek glossy white wall-mounted RO+UV water purifier with a 9 litre transparent blue-tinted water tank, chrome dispensing tap and a small blue LED status panel, front three-quarter view, pure white seamless background, soft diffused studio lighting, sharp focus, high detail, photorealistic e-commerce product photography, no text, no logo, no watermark",
+    "dealer": {
+      "price": 12160,
+      "minQty": 5
+    }
+  },
+  {
+    "id": "aqp-ro-uv-copper-10l",
+    "name": "AquaPure RO+UV+Copper 10L",
+    "slug": "aquapure-ro-uv-copper-10l",
+    "category": "purifier",
+    "brand": "AquaPure",
+    "description": "Adds a copper-infusion stage to RO+UV purification for the traditional benefits of copper-stored water. Built for families of 5–6.",
+    "features": [
+      "RO + UV + UF + copper infusion",
+      "10 L storage tank",
+      "Copper cartridge with 6000 L life",
+      "Smart tank-full auto shut-off",
+      "Digital purity display"
+    ],
+    "price": 18499,
+    "mrp": 24999,
+    "stock": 56,
+    "rating": 4.1,
+    "reviews": 459,
+    "warrantyMonths": 12,
+    "active": true,
+    "imageUrl": "",
+    "imagePrompt": "Professional product photo of a modern black and copper wall-mounted RO+UV water purifier with a copper-coloured front panel and a 10 litre storage tank, front three-quarter view, pure white seamless background, soft diffused studio lighting, sharp focus, high detail, photorealistic e-commerce product photography, no text, no logo, no watermark",
+    "dealer": {
+      "price": 14060,
+      "minQty": 5
+    }
+  },
+  {
+    "id": "aqp-alkaline-ro-8l",
+    "name": "AquaPure Alkaline RO 8L",
+    "slug": "aquapure-alkaline-ro-8l",
+    "category": "purifier",
+    "brand": "AquaPure",
+    "description": "Raises water pH to 8–9.5 with a dedicated alkaline stage after RO and UV purification. Touch display shows live TDS and filter life.",
+    "features": [
+      "RO + UV + alkaline (pH 8–9.5)",
+      "Live TDS & filter-life display",
+      "8 L storage tank",
+      "Touch controls",
+      "Child lock on hot-safe tap"
+    ],
+    "price": 21999,
+    "mrp": 28999,
+    "stock": 111,
+    "rating": 4.6,
+    "reviews": 2273,
+    "warrantyMonths": 12,
+    "active": true,
+    "imageUrl": "",
+    "imagePrompt": "Professional product photo of a premium matte grey countertop alkaline RO water purifier with a touch control display on top and an 8 litre tank, front three-quarter view, pure white seamless background, soft diffused studio lighting, sharp focus, high detail, photorealistic e-commerce product photography, no text, no logo, no watermark",
+    "dealer": {
+      "price": 16720,
+      "minQty": 5
+    }
+  },
+  {
+    "id": "aqp-ro-basic-7l",
+    "name": "PureFlo RO Basic 7L",
+    "slug": "pureflo-ro-basic-7l",
+    "category": "purifier",
+    "brand": "PureFlo",
+    "description": "An affordable RO purifier for small families. Removes salts, heavy metals and odour from municipal and borewell water.",
+    "features": [
+      "5-stage RO purification",
+      "7 L storage tank",
+      "Suitable for TDS up to 1500 ppm",
+      "Low-noise booster pump",
+      "Easy-change cartridges"
+    ],
+    "price": 8999,
+    "mrp": 12499,
+    "stock": 36,
+    "rating": 4.4,
+    "reviews": 170,
+    "warrantyMonths": 12,
+    "active": true,
+    "imageUrl": "",
+    "imagePrompt": "Professional product photo of a compact white and light blue wall-mounted RO water purifier with a 7 litre tank and a simple front tap, front three-quarter view, pure white seamless background, soft diffused studio lighting, sharp focus, high detail, photorealistic e-commerce product photography, no text, no logo, no watermark",
+    "dealer": {
+      "price": 6840,
+      "minQty": 5
+    }
+  },
+  {
+    "id": "aqp-ro-uv-smart-8l",
+    "name": "PureFlo RO+UV Smart 8L",
+    "slug": "pureflo-ro-uv-smart-8l",
+    "category": "purifier",
+    "brand": "PureFlo",
+    "description": "RO plus UV-LED purification with an in-tank UV lamp that keeps stored water germ-free. Voice alerts for low water and filter change.",
+    "features": [
+      "RO + UV-LED in-tank sterilisation",
+      "8 L storage tank",
+      "Voice alerts",
+      "Saves up to 50% water",
+      "Wall or counter mount"
+    ],
+    "price": 12999,
+    "mrp": 16999,
+    "stock": 28,
+    "rating": 4.0,
+    "reviews": 992,
+    "warrantyMonths": 12,
+    "active": true,
+    "imageUrl": "",
+    "imagePrompt": "Professional product photo of a white wall-mounted RO+UV water purifier with a transparent front window showing the tank and a teal accent stripe, front three-quarter view, pure white seamless background, soft diffused studio lighting, sharp focus, high detail, photorealistic e-commerce product photography, no text, no logo, no watermark",
+    "dealer": {
+      "price": 9880,
+      "minQty": 5
+    }
+  },
+  {
+    "id": "aqp-uv-uf-gravity-free-6l",
+    "name": "PureFlo UV+UF Gravity-Free 6L",
+    "slug": "pureflo-uv-uf-gravity-free-6l",
+    "category": "purifier",
+    "brand": "PureFlo",
+    "description": "Designed for low-TDS municipal water: UV and UF remove bacteria and cysts without wasting water or stripping minerals.",
+    "features": [
+      "UV + UF purification",
+      "Zero water wastage",
+      "Retains natural minerals",
+      "6 L storage tank",
+      "Works with tap water pressure"
+    ],
+    "price": 6999,
+    "mrp": 9499,
+    "stock": 89,
+    "rating": 4.4,
+    "reviews": 2338,
+    "warrantyMonths": 12,
+    "active": true,
+    "imageUrl": "",
+    "imagePrompt": "Professional product photo of a slim white wall-mounted UV+UF water purifier with a narrow body and a small chrome tap, front three-quarter view, pure white seamless background, soft diffused studio lighting, sharp focus, high detail, photorealistic e-commerce product photography, no text, no logo, no watermark",
+    "dealer": {
+      "price": 5320,
+      "minQty": 5
+    }
+  },
+  {
+    "id": "aqp-ro-uv-pro-12l",
+    "name": "HydroMax RO+UV Pro 12L",
+    "slug": "hydromax-ro-uv-pro-12l",
+    "category": "purifier",
+    "brand": "HydroMax",
+    "description": "High-capacity purifier for large families and small offices. Purifies 20 litres per hour with a double-membrane RO stage.",
+    "features": [
+      "Dual RO membranes, 20 L/hr",
+      "12 L storage tank",
+      "RO + UV + UF + TDS controller",
+      "Stainless-steel tap",
+      "Ideal for 8–10 people"
+    ],
+    "price": 19999,
+    "mrp": 26999,
+    "stock": 50,
+    "rating": 4.5,
+    "reviews": 2272,
+    "warrantyMonths": 12,
+    "active": true,
+    "imageUrl": "",
+    "imagePrompt": "Professional product photo of a large white and silver wall-mounted RO+UV water purifier with a 12 litre tank and a stainless steel tap, front three-quarter view, pure white seamless background, soft diffused studio lighting, sharp focus, high detail, photorealistic e-commerce product photography, no text, no logo, no watermark",
+    "dealer": {
+      "price": 15200,
+      "minQty": 5
+    }
+  },
+  {
+    "id": "aqp-under-sink-ro-10l",
+    "name": "HydroMax Under-Sink RO 10L",
+    "slug": "hydromax-under-sink-ro-10l",
+    "category": "purifier",
+    "brand": "HydroMax",
+    "description": "Fits neatly under the kitchen sink and delivers purified water through a designer chrome faucet. Frees up counter and wall space.",
+    "features": [
+      "Under-sink installation",
+      "Chrome gooseneck faucet included",
+      "RO + UV + post-carbon",
+      "10 L pressure tank",
+      "Quick-twist filters"
+    ],
+    "price": 16499,
+    "mrp": 21499,
+    "stock": 78,
+    "rating": 4.1,
+    "reviews": 1179,
+    "warrantyMonths": 12,
+    "active": true,
+    "imageUrl": "",
+    "imagePrompt": "Professional product photo of a under-sink RO water purification system with a white tank, three blue filter housings and a chrome gooseneck faucet, front three-quarter view, pure white seamless background, soft diffused studio lighting, sharp focus, high detail, photorealistic e-commerce product photography, no text, no logo, no watermark",
+    "dealer": {
+      "price": 12540,
+      "minQty": 5
+    }
+  },
+  {
+    "id": "aqp-ro-uv-uf-hot-ambient-8l",
+    "name": "HydroMax RO+UV+UF Hot & Ambient 8L",
+    "slug": "hydromax-ro-uv-uf-hot-ambient-8l",
+    "category": "purifier",
+    "brand": "HydroMax",
+    "description": "Instant hot water at 45°C, 60°C or 85°C for tea, baby formula and cooking, alongside ambient purified water.",
+    "features": [
+      "Hot water at 3 temperature settings",
+      "RO + UV + UF purification",
+      "8 L storage tank",
+      "Child safety lock on hot tap",
+      "Energy-saving mode"
+    ],
+    "price": 24999,
+    "mrp": 32999,
+    "stock": 128,
+    "rating": 4.7,
+    "reviews": 693,
+    "warrantyMonths": 12,
+    "active": true,
+    "imageUrl": "",
+    "imagePrompt": "Professional product photo of a white countertop RO water purifier with two taps for hot and ambient water and a red-blue indicator display, front three-quarter view, pure white seamless background, soft diffused studio lighting, sharp focus, high detail, photorealistic e-commerce product photography, no text, no logo, no watermark",
+    "dealer": {
+      "price": 19000,
+      "minQty": 5
+    }
+  },
+  {
+    "id": "aqp-ro-mineral-9l",
+    "name": "ClearSip RO Mineral+ 9L",
+    "slug": "clearsip-ro-mineral-9l",
+    "category": "purifier",
+    "brand": "ClearSip",
+    "description": "Mineral+ cartridge adds back calcium and magnesium after RO for naturally sweet-tasting water.",
+    "features": [
+      "RO + UV + mineral boost",
+      "9 L storage tank",
+      "TDS adjuster",
+      "Filter-change indicator",
+      "1-year free service"
+    ],
+    "price": 13499,
+    "mrp": 17999,
+    "stock": 114,
+    "rating": 4.3,
+    "reviews": 1178,
+    "warrantyMonths": 12,
+    "active": true,
+    "imageUrl": "",
+    "imagePrompt": "Professional product photo of a glossy white wall-mounted RO water purifier with a light green accent panel and a 9 litre tank, front three-quarter view, pure white seamless background, soft diffused studio lighting, sharp focus, high detail, photorealistic e-commerce product photography, no text, no logo, no watermark",
+    "dealer": {
+      "price": 10260,
+      "minQty": 5
+    }
+  },
+  {
+    "id": "aqp-uv-compact-5l",
+    "name": "ClearSip UV Compact 5L",
+    "slug": "clearsip-uv-compact-5l",
+    "category": "purifier",
+    "brand": "ClearSip",
+    "description": "A compact UV purifier for soft municipal water and small kitchens. Kills 99.99% of bacteria and viruses.",
+    "features": [
+      "UV purification",
+      "5 L storage tank",
+      "Compact wall mount",
+      "Low power consumption",
+      "Sediment + carbon pre-filters"
+    ],
+    "price": 5499,
+    "mrp": 7499,
+    "stock": 44,
+    "rating": 4.1,
+    "reviews": 1418,
+    "warrantyMonths": 12,
+    "active": true,
+    "imageUrl": "",
+    "imagePrompt": "Professional product photo of a small white compact UV water purifier with a 5 litre tank and a rounded front, front three-quarter view, pure white seamless background, soft diffused studio lighting, sharp focus, high detail, photorealistic e-commerce product photography, no text, no logo, no watermark",
+    "dealer": {
+      "price": 4180,
+      "minQty": 5
+    }
+  },
+  {
+    "id": "aqp-ro-uv-zinc-10l",
+    "name": "ClearSip RO+UV Zinc 10L",
+    "slug": "clearsip-ro-uv-zinc-10l",
+    "category": "purifier",
+    "brand": "ClearSip",
+    "description": "Zinc-infusion stage adds immunity-supporting zinc to purified water. Robust build for hard water areas.",
+    "features": [
+      "RO + UV + zinc infusion",
+      "10 L storage tank",
+      "Hard-water ready (TDS 2000)",
+      "Auto flush",
+      "Leak-proof design"
+    ],
+    "price": 15499,
+    "mrp": 19999,
+    "stock": 38,
+    "rating": 4.0,
+    "reviews": 436,
+    "warrantyMonths": 12,
+    "active": true,
+    "imageUrl": "",
+    "imagePrompt": "Professional product photo of a white and steel-grey wall-mounted RO+UV water purifier with a 10 litre tank and a metallic front strip, front three-quarter view, pure white seamless background, soft diffused studio lighting, sharp focus, high detail, photorealistic e-commerce product photography, no text, no logo, no watermark",
+    "dealer": {
+      "price": 11780,
+      "minQty": 5
+    }
+  },
+  {
+    "id": "aqp-commercial-ro-25-lph",
+    "name": "AquaPure Commercial RO 25 LPH",
+    "slug": "aquapure-commercial-ro-25-lph",
+    "category": "purifier",
+    "brand": "AquaPure",
+    "description": "A 25 litres-per-hour commercial RO plant for offices, clinics and small restaurants.",
+    "features": [
+      "25 litres per hour output",
+      "Stainless-steel frame",
+      "Pressure gauge & auto cut-off",
+      "Pre-filter + RO + post-carbon",
+      "Commercial warranty"
+    ],
+    "price": 34999,
+    "mrp": 44999,
+    "stock": 70,
+    "rating": 4.7,
+    "reviews": 1123,
+    "warrantyMonths": 12,
+    "active": true,
+    "imageUrl": "",
+    "imagePrompt": "Professional product photo of a floor-standing commercial RO water purifier with a stainless steel frame, multiple blue filter housings and a pressure gauge, front three-quarter view, pure white seamless background, soft diffused studio lighting, sharp focus, high detail, photorealistic e-commerce product photography, no text, no logo, no watermark",
+    "dealer": {
+      "price": 26600,
+      "minQty": 5
+    }
+  },
+  {
+    "id": "aqp-ro-uv-copper-slim-7l",
+    "name": "PureFlo RO+UV Copper Slim 7L",
+    "slug": "pureflo-ro-uv-copper-slim-7l",
+    "category": "purifier",
+    "brand": "PureFlo",
+    "description": "A slim-profile copper purifier for compact kitchens.",
+    "features": [
+      "RO + UV + copper",
+      "7 L tank in slim body",
+      "Copper-tone tap",
+      "Low water wastage",
+      "Filter alert"
+    ],
+    "price": 11999,
+    "mrp": 15499,
+    "stock": 128,
+    "rating": 3.9,
+    "reviews": 1921,
+    "warrantyMonths": 12,
+    "active": true,
+    "imageUrl": "",
+    "imagePrompt": "Professional product photo of a slim tall white wall-mounted RO+UV purifier with a copper coloured tap and a 7 litre tank, front three-quarter view, pure white seamless background, soft diffused studio lighting, sharp focus, high detail, photorealistic e-commerce product photography, no text, no logo, no watermark",
+    "dealer": {
+      "price": 9120,
+      "minQty": 5
+    }
+  },
+  {
+    "id": "aqp-smart-wi-fi-ro-9l",
+    "name": "HydroMax Smart Wi-Fi RO 9L",
+    "slug": "hydromax-smart-wi-fi-ro-9l",
+    "category": "purifier",
+    "brand": "HydroMax",
+    "description": "Connects to the HydroMax app over Wi-Fi to track water consumption, purity and filter life remotely.",
+    "features": [
+      "Wi-Fi app monitoring",
+      "RO + UV + UF + alkaline",
+      "Live TDS on glass display",
+      "9 L storage tank",
+      "Auto filter reorder reminders"
+    ],
+    "price": 22999,
+    "mrp": 29999,
+    "stock": 93,
+    "rating": 4.0,
+    "reviews": 1590,
+    "warrantyMonths": 12,
+    "active": true,
+    "imageUrl": "",
+    "imagePrompt": "Professional product photo of a modern black glass-front smart RO water purifier with a glowing blue ring light and a 9 litre tank, front three-quarter view, pure white seamless background, soft diffused studio lighting, sharp focus, high detail, photorealistic e-commerce product photography, no text, no logo, no watermark",
+    "dealer": {
+      "price": 17480,
+      "minQty": 5
+    }
+  },
+  {
+    "id": "aqp-hot-cold-floor-dispenser",
+    "name": "AquaPure Hot & Cold Floor Dispenser",
+    "slug": "aquapure-hot-cold-floor-dispenser",
+    "category": "dispenser",
+    "brand": "AquaPure",
+    "description": "Instant hot and chilled water from 20 L jars. Compressor cooling delivers cold water in minutes.",
+    "features": [
+      "Hot (85°C) and cold (8°C)",
+      "Compressor cooling",
+      "Fits standard 20 L jars",
+      "Child-safe hot tap",
+      "Removable drip tray"
+    ],
+    "price": 11499,
+    "mrp": 14999,
+    "stock": 35,
+    "rating": 4.4,
+    "reviews": 1521,
+    "warrantyMonths": 12,
+    "active": true,
+    "imageUrl": "",
+    "imagePrompt": "Professional product photo of a tall white floor-standing hot and cold water dispenser with a top-loading 20 litre blue water bottle, red and blue taps, front three-quarter view, pure white seamless background, soft diffused studio lighting, sharp focus, high detail, photorealistic e-commerce product photography, no text, no logo, no watermark",
+    "dealer": {
+      "price": 8970,
+      "minQty": 5
+    }
+  },
+  {
+    "id": "aqp-countertop-hot-cold-dispenser",
+    "name": "AquaPure Countertop Hot & Cold Dispenser",
+    "slug": "aquapure-countertop-hot-cold-dispenser",
+    "category": "dispenser",
+    "brand": "AquaPure",
+    "description": "Space-saving countertop dispenser for homes and small offices.",
+    "features": [
+      "Hot and cold water",
+      "Countertop design",
+      "Fits 20 L jars",
+      "Overheat protection",
+      "Low energy use"
+    ],
+    "price": 7499,
+    "mrp": 9999,
+    "stock": 98,
+    "rating": 4.1,
+    "reviews": 324,
+    "warrantyMonths": 12,
+    "active": true,
+    "imageUrl": "",
+    "imagePrompt": "Professional product photo of a compact white countertop hot and cold water dispenser with red and blue push taps and a 20 litre bottle on top, front three-quarter view, pure white seamless background, soft diffused studio lighting, sharp focus, high detail, photorealistic e-commerce product photography, no text, no logo, no watermark",
+    "dealer": {
+      "price": 5850,
+      "minQty": 5
+    }
+  },
+  {
+    "id": "aqp-bottom-load-dispenser-with-fridge",
+    "name": "PureFlo Bottom-Load Dispenser with Fridge",
+    "slug": "pureflo-bottom-load-dispenser-with-fridge",
+    "category": "dispenser",
+    "brand": "PureFlo",
+    "description": "Bottom-loading means no lifting heavy jars. Includes a 16 L mini-refrigerator cabinet.",
+    "features": [
+      "Bottom-loading bottle",
+      "Hot, cold and normal taps",
+      "16 L refrigerator cabinet",
+      "Stainless-steel body",
+      "Bottle-empty indicator"
+    ],
+    "price": 16999,
+    "mrp": 21999,
+    "stock": 30,
+    "rating": 4.5,
+    "reviews": 1225,
+    "warrantyMonths": 12,
+    "active": true,
+    "imageUrl": "",
+    "imagePrompt": "Professional product photo of a stainless steel floor-standing bottom-load water dispenser with three taps and a small refrigerator cabinet below, front three-quarter view, pure white seamless background, soft diffused studio lighting, sharp focus, high detail, photorealistic e-commerce product photography, no text, no logo, no watermark",
+    "dealer": {
+      "price": 13260,
+      "minQty": 5
+    }
+  },
+  {
+    "id": "aqp-normal-cold-dispenser",
+    "name": "PureFlo Normal & Cold Dispenser",
+    "slug": "pureflo-normal-cold-dispenser",
+    "category": "dispenser",
+    "brand": "PureFlo",
+    "description": "Cool and normal water for homes, shops and waiting areas.",
+    "features": [
+      "Normal and cold water",
+      "Compressor cooling",
+      "Fits 20 L jars",
+      "Food-grade steel tank",
+      "Easy-clean drip tray"
+    ],
+    "price": 8999,
+    "mrp": 11499,
+    "stock": 35,
+    "rating": 4.7,
+    "reviews": 453,
+    "warrantyMonths": 12,
+    "active": true,
+    "imageUrl": "",
+    "imagePrompt": "Professional product photo of a white and grey floor-standing water dispenser with two taps for normal and cold water and a water bottle on top, front three-quarter view, pure white seamless background, soft diffused studio lighting, sharp focus, high detail, photorealistic e-commerce product photography, no text, no logo, no watermark",
+    "dealer": {
+      "price": 7020,
+      "minQty": 5
+    }
+  },
+  {
+    "id": "aqp-stainless-steel-office-dispenser",
+    "name": "HydroMax Stainless Steel Office Dispenser",
+    "slug": "hydromax-stainless-steel-office-dispenser",
+    "category": "dispenser",
+    "brand": "HydroMax",
+    "description": "Heavy-duty steel dispenser built for offices with high daily usage.",
+    "features": [
+      "Hot, cold and normal",
+      "Brushed stainless steel",
+      "High-capacity cooling 3 L/hr",
+      "Fits 20 L jars",
+      "Commercial grade"
+    ],
+    "price": 13999,
+    "mrp": 17999,
+    "stock": 73,
+    "rating": 4.2,
+    "reviews": 1534,
+    "warrantyMonths": 12,
+    "active": true,
+    "imageUrl": "",
+    "imagePrompt": "Professional product photo of a brushed stainless steel floor-standing office water dispenser with three taps and a drip tray, front three-quarter view, pure white seamless background, soft diffused studio lighting, sharp focus, high detail, photorealistic e-commerce product photography, no text, no logo, no watermark",
+    "dealer": {
+      "price": 10920,
+      "minQty": 5
+    }
+  },
+  {
+    "id": "aqp-tabletop-cold-dispenser",
+    "name": "HydroMax Tabletop Cold Dispenser",
+    "slug": "hydromax-tabletop-cold-dispenser",
+    "category": "dispenser",
+    "brand": "HydroMax",
+    "description": "Simple, reliable chilled water for shops and small offices.",
+    "features": [
+      "Cold water at 8–10°C",
+      "Tabletop design",
+      "Fits 20 L jars",
+      "Quiet operation",
+      "Low power"
+    ],
+    "price": 6499,
+    "mrp": 8499,
+    "stock": 45,
+    "rating": 4.2,
+    "reviews": 898,
+    "warrantyMonths": 12,
+    "active": true,
+    "imageUrl": "",
+    "imagePrompt": "Professional product photo of a small black and silver tabletop cold water dispenser with a single blue tap and a 20 litre bottle, front three-quarter view, pure white seamless background, soft diffused studio lighting, sharp focus, high detail, photorealistic e-commerce product photography, no text, no logo, no watermark",
+    "dealer": {
+      "price": 5070,
+      "minQty": 5
+    }
+  },
+  {
+    "id": "aqp-pou-dispenser-with-ro",
+    "name": "ClearSip POU Dispenser with RO",
+    "slug": "clearsip-pou-dispenser-with-ro",
+    "category": "dispenser",
+    "brand": "ClearSip",
+    "description": "Connects directly to the water line and purifies with RO — no jars needed.",
+    "features": [
+      "Built-in RO + UV purification",
+      "Direct water-line connection",
+      "Hot, cold and normal",
+      "No bottles needed",
+      "Touch dispensing"
+    ],
+    "price": 19999,
+    "mrp": 25999,
+    "stock": 110,
+    "rating": 4.1,
+    "reviews": 332,
+    "warrantyMonths": 12,
+    "active": true,
+    "imageUrl": "",
+    "imagePrompt": "Professional product photo of a sleek white point-of-use water dispenser with built-in RO purification, two taps and no bottle, front three-quarter view, pure white seamless background, soft diffused studio lighting, sharp focus, high detail, photorealistic e-commerce product photography, no text, no logo, no watermark",
+    "dealer": {
+      "price": 15600,
+      "minQty": 5
+    }
+  },
+  {
+    "id": "aqp-kids-safe-hot-cold-dispenser",
+    "name": "ClearSip Kids-Safe Hot & Cold Dispenser",
+    "slug": "clearsip-kids-safe-hot-cold-dispenser",
+    "category": "dispenser",
+    "brand": "ClearSip",
+    "description": "A family dispenser with a two-step child lock on the hot tap.",
+    "features": [
+      "Two-step child lock",
+      "Hot and cold water",
+      "Fits 20 L jars",
+      "Energy-saving switch",
+      "Rounded safe edges"
+    ],
+    "price": 9999,
+    "mrp": 12999,
+    "stock": 102,
+    "rating": 4.5,
+    "reviews": 2227,
+    "warrantyMonths": 12,
+    "active": true,
+    "imageUrl": "",
+    "imagePrompt": "Professional product photo of a white floor-standing hot and cold water dispenser with a child lock button on the red tap and a bottle on top, front three-quarter view, pure white seamless background, soft diffused studio lighting, sharp focus, high detail, photorealistic e-commerce product photography, no text, no logo, no watermark",
+    "dealer": {
+      "price": 7800,
+      "minQty": 5
+    }
+  },
+  {
+    "id": "aqp-ro-booster-pump-24v-75-gpd",
+    "name": "AquaPure RO Booster Pump 24V 75 GPD",
+    "slug": "aquapure-ro-booster-pump-24v-75-gpd",
+    "category": "pump",
+    "brand": "AquaPure",
+    "description": "24 V diaphragm booster pump for home RO purifiers up to 75 GPD membranes.",
+    "features": [
+      "High self-priming capability",
+      "Thermal overload protection",
+      "Food-grade materials",
+      "Easy push-fit connections",
+      "Low power consumption"
+    ],
+    "price": 1499,
+    "mrp": 2199,
+    "stock": 118,
+    "rating": 4.1,
+    "reviews": 1933,
+    "warrantyMonths": 12,
+    "active": true,
+    "imageUrl": "",
+    "imagePrompt": "Professional product photo of a black diaphragm RO booster pump motor with a white pump head and two push-fit water ports, front three-quarter view, pure white seamless background, soft diffused studio lighting, sharp focus, high detail, photorealistic e-commerce product photography, no text, no logo, no watermark",
+    "dealer": {
+      "price": 1120,
+      "minQty": 5
+    }
+  },
+  {
+    "id": "aqp-ro-booster-pump-36v-100-gpd",
+    "name": "AquaPure RO Booster Pump 36V 100 GPD",
+    "slug": "aquapure-ro-booster-pump-36v-100-gpd",
+    "category": "pump",
+    "brand": "AquaPure",
+    "description": "36 V booster pump for 100 GPD RO systems; higher pressure for low-pressure inlet lines.",
+    "features": [
+      "High self-priming capability",
+      "Thermal overload protection",
+      "Food-grade materials",
+      "Easy push-fit connections",
+      "Low power consumption"
+    ],
+    "price": 1899,
+    "mrp": 2699,
+    "stock": 73,
+    "rating": 4.1,
+    "reviews": 2321,
+    "warrantyMonths": 12,
+    "active": true,
+    "imageUrl": "",
+    "imagePrompt": "Professional product photo of a black and grey diaphragm RO booster pump with a large motor and white pump head, front three-quarter view, pure white seamless background, soft diffused studio lighting, sharp focus, high detail, photorealistic e-commerce product photography, no text, no logo, no watermark",
+    "dealer": {
+      "price": 1420,
+      "minQty": 5
+    }
+  },
+  {
+    "id": "aqp-silent-booster-pump-24v",
+    "name": "PureFlo Silent Booster Pump 24V",
+    "slug": "pureflo-silent-booster-pump-24v",
+    "category": "pump",
+    "brand": "PureFlo",
+    "description": "Low-noise booster pump with anti-vibration feet for under-sink and wall units.",
+    "features": [
+      "High self-priming capability",
+      "Thermal overload protection",
+      "Food-grade materials",
+      "Easy push-fit connections",
+      "Low power consumption"
+    ],
+    "price": 1699,
+    "mrp": 2399,
+    "stock": 53,
+    "rating": 4.5,
+    "reviews": 269,
+    "warrantyMonths": 12,
+    "active": true,
+    "imageUrl": "",
+    "imagePrompt": "Professional product photo of a compact white silent RO booster pump with rubber mounting feet and two quick-connect ports, front three-quarter view, pure white seamless background, soft diffused studio lighting, sharp focus, high detail, photorealistic e-commerce product photography, no text, no logo, no watermark",
+    "dealer": {
+      "price": 1270,
+      "minQty": 5
+    }
+  },
+  {
+    "id": "aqp-booster-pump-48v-commercial",
+    "name": "PureFlo Booster Pump 48V Commercial",
+    "slug": "pureflo-booster-pump-48v-commercial",
+    "category": "pump",
+    "brand": "PureFlo",
+    "description": "48 V high-flow pump for commercial RO plants up to 50 LPH.",
+    "features": [
+      "High self-priming capability",
+      "Thermal overload protection",
+      "Food-grade materials",
+      "Easy push-fit connections",
+      "Low power consumption"
+    ],
+    "price": 3499,
+    "mrp": 4699,
+    "stock": 54,
+    "rating": 4.6,
+    "reviews": 1332,
+    "warrantyMonths": 12,
+    "active": true,
+    "imageUrl": "",
+    "imagePrompt": "Professional product photo of a heavy duty black commercial RO booster pump with a metal bracket and large pump head, front three-quarter view, pure white seamless background, soft diffused studio lighting, sharp focus, high detail, photorealistic e-commerce product photography, no text, no logo, no watermark",
+    "dealer": {
+      "price": 2620,
+      "minQty": 5
+    }
+  },
+  {
+    "id": "aqp-pressure-booster-pump-0-5-hp",
+    "name": "HydroMax Pressure Booster Pump 0.5 HP",
+    "slug": "hydromax-pressure-booster-pump-0-5-hp",
+    "category": "pump",
+    "brand": "HydroMax",
+    "description": "Boosts household water pressure for showers, taps and purifiers. Automatic pressure switch.",
+    "features": [
+      "High self-priming capability",
+      "Thermal overload protection",
+      "Food-grade materials",
+      "Easy push-fit connections",
+      "Low power consumption"
+    ],
+    "price": 5999,
+    "mrp": 7999,
+    "stock": 76,
+    "rating": 4.1,
+    "reviews": 904,
+    "warrantyMonths": 12,
+    "active": true,
+    "imageUrl": "",
+    "imagePrompt": "Professional product photo of a blue cast-iron domestic pressure booster water pump with a small pressure tank and brass fittings, front three-quarter view, pure white seamless background, soft diffused studio lighting, sharp focus, high detail, photorealistic e-commerce product photography, no text, no logo, no watermark",
+    "dealer": {
+      "price": 4500,
+      "minQty": 5
+    }
+  },
+  {
+    "id": "aqp-automatic-pressure-pump-0-25-hp",
+    "name": "HydroMax Automatic Pressure Pump 0.25 HP",
+    "slug": "hydromax-automatic-pressure-pump-0-25-hp",
+    "category": "pump",
+    "brand": "HydroMax",
+    "description": "Quiet automatic pump that starts when you open a tap and stops when you close it.",
+    "features": [
+      "High self-priming capability",
+      "Thermal overload protection",
+      "Food-grade materials",
+      "Easy push-fit connections",
+      "Low power consumption"
+    ],
+    "price": 4499,
+    "mrp": 5999,
+    "stock": 97,
+    "rating": 4.7,
+    "reviews": 1328,
+    "warrantyMonths": 12,
+    "active": true,
+    "imageUrl": "",
+    "imagePrompt": "Professional product photo of a compact blue automatic water pressure pump with a round pressure switch on top, front three-quarter view, pure white seamless background, soft diffused studio lighting, sharp focus, high detail, photorealistic e-commerce product photography, no text, no logo, no watermark",
+    "dealer": {
+      "price": 3370,
+      "minQty": 5
+    }
+  },
+  {
+    "id": "aqp-ro-pump-24v-with-smps-combo",
+    "name": "ClearSip RO Pump 24V with SMPS Combo",
+    "slug": "clearsip-ro-pump-24v-with-smps-combo",
+    "category": "pump",
+    "brand": "ClearSip",
+    "description": "Ready-to-fit combo: 24 V booster pump with a matching SMPS power supply.",
+    "features": [
+      "High self-priming capability",
+      "Thermal overload protection",
+      "Food-grade materials",
+      "Easy push-fit connections",
+      "Low power consumption"
+    ],
+    "price": 2199,
+    "mrp": 2999,
+    "stock": 52,
+    "rating": 4.5,
+    "reviews": 1660,
+    "warrantyMonths": 12,
+    "active": true,
+    "imageUrl": "",
+    "imagePrompt": "Professional product photo of a black RO booster pump placed next to a black 24 volt SMPS power adapter with cable, front three-quarter view, pure white seamless background, soft diffused studio lighting, sharp focus, high detail, photorealistic e-commerce product photography, no text, no logo, no watermark",
+    "dealer": {
+      "price": 1650,
+      "minQty": 5
+    }
+  },
+  {
+    "id": "aqp-mini-booster-pump-12v",
+    "name": "ClearSip Mini Booster Pump 12V",
+    "slug": "clearsip-mini-booster-pump-12v",
+    "category": "pump",
+    "brand": "ClearSip",
+    "description": "Compact 12 V pump for gravity-fed purifiers and low-pressure taps.",
+    "features": [
+      "High self-priming capability",
+      "Thermal overload protection",
+      "Food-grade materials",
+      "Easy push-fit connections",
+      "Low power consumption"
+    ],
+    "price": 1299,
+    "mrp": 1799,
+    "stock": 138,
+    "rating": 4.7,
+    "reviews": 1919,
+    "warrantyMonths": 12,
+    "active": true,
+    "imageUrl": "",
+    "imagePrompt": "Professional product photo of a small black 12 volt mini water booster pump with two white push-fit ports, front three-quarter view, pure white seamless background, soft diffused studio lighting, sharp focus, high detail, photorealistic e-commerce product photography, no text, no logo, no watermark",
+    "dealer": {
+      "price": 970,
+      "minQty": 5
+    }
+  },
+  {
+    "id": "aqp-sediment-filter-10-5-micron",
+    "name": "AquaPure Sediment Filter 10\" (5 Micron)",
+    "slug": "aquapure-sediment-filter-10-5-micron",
+    "category": "filter",
+    "brand": "AquaPure",
+    "description": "Traps sand, rust and dirt particles down to 5 microns. Replace every 3–6 months.",
+    "features": [
+      "5-micron filtration",
+      "10-inch standard size",
+      "Protects RO membrane",
+      "Food-grade polypropylene"
+    ],
+    "price": 249,
+    "mrp": 399,
+    "stock": 193,
+    "rating": 4.1,
+    "reviews": 1050,
+    "warrantyMonths": 6,
+    "active": true,
+    "imageUrl": "",
+    "imagePrompt": "Professional product photo of a white 10 inch spun polypropylene sediment filter cartridge with a textured fibrous surface, front three-quarter view, pure white seamless background, soft diffused studio lighting, sharp focus, high detail, photorealistic e-commerce product photography, no text, no logo, no watermark",
+    "dealer": {
+      "price": 180,
+      "minQty": 20
+    }
+  },
+  {
+    "id": "aqp-pre-carbon-block-filter-10",
+    "name": "AquaPure Pre-Carbon Block Filter 10\"",
+    "slug": "aquapure-pre-carbon-block-filter-10",
+    "category": "filter",
+    "brand": "AquaPure",
+    "description": "Removes chlorine, odour and organic chemicals before water reaches the RO membrane.",
+    "features": [
+      "Activated carbon block",
+      "Removes chlorine & odour",
+      "10-inch size",
+      "6-month life"
+    ],
+    "price": 449,
+    "mrp": 699,
+    "stock": 501,
+    "rating": 4.4,
+    "reviews": 1116,
+    "warrantyMonths": 6,
+    "active": true,
+    "imageUrl": "",
+    "imagePrompt": "Professional product photo of a black activated carbon block water filter cartridge 10 inch with white end caps, front three-quarter view, pure white seamless background, soft diffused studio lighting, sharp focus, high detail, photorealistic e-commerce product photography, no text, no logo, no watermark",
+    "dealer": {
+      "price": 320,
+      "minQty": 20
+    }
+  },
+  {
+    "id": "aqp-post-carbon-inline-filter",
+    "name": "AquaPure Post-Carbon Inline Filter",
+    "slug": "aquapure-post-carbon-inline-filter",
+    "category": "filter",
+    "brand": "AquaPure",
+    "description": "Final polishing stage that improves taste and removes residual odour.",
+    "features": [
+      "Coconut-shell carbon",
+      "Improves taste",
+      "Inline push-fit",
+      "Universal fit"
+    ],
+    "price": 349,
+    "mrp": 549,
+    "stock": 502,
+    "rating": 4.4,
+    "reviews": 1675,
+    "warrantyMonths": 6,
+    "active": true,
+    "imageUrl": "",
+    "imagePrompt": "Professional product photo of a white inline post carbon water filter cartridge tube with push-fit connectors on both ends, front three-quarter view, pure white seamless background, soft diffused studio lighting, sharp focus, high detail, photorealistic e-commerce product photography, no text, no logo, no watermark",
+    "dealer": {
+      "price": 250,
+      "minQty": 20
+    }
+  },
+  {
+    "id": "aqp-ro-membrane-75-gpd",
+    "name": "PureFlo RO Membrane 75 GPD",
+    "slug": "pureflo-ro-membrane-75-gpd",
+    "category": "filter",
+    "brand": "PureFlo",
+    "description": "Thin-film composite membrane that removes up to 95% of dissolved solids.",
+    "features": [
+      "75 gallons per day",
+      "TFC membrane",
+      "Up to 95% TDS rejection",
+      "Fits most domestic purifiers"
+    ],
+    "price": 1899,
+    "mrp": 2799,
+    "stock": 305,
+    "rating": 4.1,
+    "reviews": 606,
+    "warrantyMonths": 6,
+    "active": true,
+    "imageUrl": "",
+    "imagePrompt": "Professional product photo of a white RO membrane cylinder 75 GPD with a blue label band and black rubber seal, front three-quarter view, pure white seamless background, soft diffused studio lighting, sharp focus, high detail, photorealistic e-commerce product photography, no text, no logo, no watermark",
+    "dealer": {
+      "price": 1370,
+      "minQty": 10
+    }
+  },
+  {
+    "id": "aqp-ro-membrane-80-gpd",
+    "name": "PureFlo RO Membrane 80 GPD",
+    "slug": "pureflo-ro-membrane-80-gpd",
+    "category": "filter",
+    "brand": "PureFlo",
+    "description": "Higher-flow membrane for families with heavier daily use.",
+    "features": [
+      "80 gallons per day",
+      "High rejection TFC",
+      "Long 12–18 month life",
+      "Universal size"
+    ],
+    "price": 2099,
+    "mrp": 2999,
+    "stock": 380,
+    "rating": 4.3,
+    "reviews": 232,
+    "warrantyMonths": 6,
+    "active": true,
+    "imageUrl": "",
+    "imagePrompt": "Professional product photo of a white RO membrane cylinder 80 GPD with a teal label band, front three-quarter view, pure white seamless background, soft diffused studio lighting, sharp focus, high detail, photorealistic e-commerce product photography, no text, no logo, no watermark",
+    "dealer": {
+      "price": 1510,
+      "minQty": 10
+    }
+  },
+  {
+    "id": "aqp-ro-membrane-100-gpd",
+    "name": "HydroMax RO Membrane 100 GPD",
+    "slug": "hydromax-ro-membrane-100-gpd",
+    "category": "filter",
+    "brand": "HydroMax",
+    "description": "Commercial-grade 100 GPD membrane for high-capacity purifiers.",
+    "features": [
+      "100 gallons per day",
+      "High-flow design",
+      "Up to 96% TDS rejection",
+      "For 12 L+ purifiers"
+    ],
+    "price": 2499,
+    "mrp": 3499,
+    "stock": 560,
+    "rating": 4.0,
+    "reviews": 695,
+    "warrantyMonths": 6,
+    "active": true,
+    "imageUrl": "",
+    "imagePrompt": "Professional product photo of a white RO membrane cylinder 100 GPD with a silver label band, front three-quarter view, pure white seamless background, soft diffused studio lighting, sharp focus, high detail, photorealistic e-commerce product photography, no text, no logo, no watermark",
+    "dealer": {
+      "price": 1800,
+      "minQty": 10
+    }
+  },
+  {
+    "id": "aqp-uf-membrane-cartridge",
+    "name": "HydroMax UF Membrane Cartridge",
+    "slug": "hydromax-uf-membrane-cartridge",
+    "category": "filter",
+    "brand": "HydroMax",
+    "description": "Hollow-fibre UF removes bacteria and cysts without electricity.",
+    "features": [
+      "0.01 micron hollow fibre",
+      "Works without power",
+      "Removes cysts & bacteria",
+      "Inline fit"
+    ],
+    "price": 699,
+    "mrp": 999,
+    "stock": 525,
+    "rating": 4.5,
+    "reviews": 300,
+    "warrantyMonths": 6,
+    "active": true,
+    "imageUrl": "",
+    "imagePrompt": "Professional product photo of a transparent UF ultrafiltration membrane cartridge showing white hollow fibres inside, front three-quarter view, pure white seamless background, soft diffused studio lighting, sharp focus, high detail, photorealistic e-commerce product photography, no text, no logo, no watermark",
+    "dealer": {
+      "price": 500,
+      "minQty": 20
+    }
+  },
+  {
+    "id": "aqp-mineral-cartridge",
+    "name": "ClearSip Mineral Cartridge",
+    "slug": "clearsip-mineral-cartridge",
+    "category": "filter",
+    "brand": "ClearSip",
+    "description": "Adds calcium and magnesium back to RO water for better taste.",
+    "features": [
+      "Adds Ca & Mg",
+      "Balances pH",
+      "Inline push-fit",
+      "6-month life"
+    ],
+    "price": 549,
+    "mrp": 799,
+    "stock": 317,
+    "rating": 4.2,
+    "reviews": 1957,
+    "warrantyMonths": 6,
+    "active": true,
+    "imageUrl": "",
+    "imagePrompt": "Professional product photo of a white inline mineral cartridge filter with small coloured mineral balls visible through a clear window, front three-quarter view, pure white seamless background, soft diffused studio lighting, sharp focus, high detail, photorealistic e-commerce product photography, no text, no logo, no watermark",
+    "dealer": {
+      "price": 400,
+      "minQty": 20
+    }
+  },
+  {
+    "id": "aqp-alkaline-cartridge-ph",
+    "name": "ClearSip Alkaline Cartridge pH+",
+    "slug": "clearsip-alkaline-cartridge-ph",
+    "category": "filter",
+    "brand": "ClearSip",
+    "description": "Raises pH of purified water to a mildly alkaline 8–9.",
+    "features": [
+      "Raises pH to 8–9",
+      "Antioxidant water",
+      "Inline fit",
+      "Easy install"
+    ],
+    "price": 649,
+    "mrp": 949,
+    "stock": 390,
+    "rating": 4.1,
+    "reviews": 2306,
+    "warrantyMonths": 6,
+    "active": true,
+    "imageUrl": "",
+    "imagePrompt": "Professional product photo of a white inline alkaline water filter cartridge with a light blue band and push-fit ends, front three-quarter view, pure white seamless background, soft diffused studio lighting, sharp focus, high detail, photorealistic e-commerce product photography, no text, no logo, no watermark",
+    "dealer": {
+      "price": 470,
+      "minQty": 20
+    }
+  },
+  {
+    "id": "aqp-copper-infusion-cartridge",
+    "name": "AquaPure Copper Infusion Cartridge",
+    "slug": "aquapure-copper-infusion-cartridge",
+    "category": "filter",
+    "brand": "AquaPure",
+    "description": "Releases trace copper ions into purified water.",
+    "features": [
+      "Copper ion infusion",
+      "Natural antibacterial",
+      "Inline fit",
+      "6000 L life"
+    ],
+    "price": 749,
+    "mrp": 1099,
+    "stock": 560,
+    "rating": 4.7,
+    "reviews": 509,
+    "warrantyMonths": 6,
+    "active": true,
+    "imageUrl": "",
+    "imagePrompt": "Professional product photo of a copper coloured inline copper infusion water filter cartridge with metallic finish, front three-quarter view, pure white seamless background, soft diffused studio lighting, sharp focus, high detail, photorealistic e-commerce product photography, no text, no logo, no watermark",
+    "dealer": {
+      "price": 540,
+      "minQty": 20
+    }
+  },
+  {
+    "id": "aqp-complete-filter-kit-sediment-carbon-post",
+    "name": "PureFlo Complete Filter Kit (Sediment+Carbon+Post)",
+    "slug": "pureflo-complete-filter-kit-sediment-carbon-post",
+    "category": "filter",
+    "brand": "PureFlo",
+    "description": "Full annual-service filter set for most RO purifiers.",
+    "features": [
+      "3 filters in one kit",
+      "Annual service set",
+      "Universal fit",
+      "Saves 30% vs separate"
+    ],
+    "price": 899,
+    "mrp": 1399,
+    "stock": 469,
+    "rating": 4.7,
+    "reviews": 1132,
+    "warrantyMonths": 6,
+    "active": true,
+    "imageUrl": "",
+    "imagePrompt": "Professional product photo of a set of three water filter cartridges: white sediment filter, black carbon block and white inline post carbon filter arranged together, front three-quarter view, pure white seamless background, soft diffused studio lighting, sharp focus, high detail, photorealistic e-commerce product photography, no text, no logo, no watermark",
+    "dealer": {
+      "price": 650,
+      "minQty": 20
+    }
+  },
+  {
+    "id": "aqp-spun-filter-20-jumbo",
+    "name": "HydroMax Spun Filter 20\" Jumbo",
+    "slug": "hydromax-spun-filter-20-jumbo",
+    "category": "filter",
+    "brand": "HydroMax",
+    "description": "Jumbo sediment filter for whole-house and commercial pre-filtration.",
+    "features": [
+      "20-inch jumbo size",
+      "5-micron",
+      "Whole-house use",
+      "High dirt-holding capacity"
+    ],
+    "price": 599,
+    "mrp": 899,
+    "stock": 513,
+    "rating": 4.5,
+    "reviews": 496,
+    "warrantyMonths": 6,
+    "active": true,
+    "imageUrl": "",
+    "imagePrompt": "Professional product photo of a large 20 inch white spun sediment filter cartridge, jumbo size, front three-quarter view, pure white seamless background, soft diffused studio lighting, sharp focus, high detail, photorealistic e-commerce product photography, no text, no logo, no watermark",
+    "dealer": {
+      "price": 430,
+      "minQty": 20
+    }
+  },
+  {
+    "id": "aqp-iron-removal-filter",
+    "name": "ClearSip Iron Removal Filter",
+    "slug": "clearsip-iron-removal-filter",
+    "category": "filter",
+    "brand": "ClearSip",
+    "description": "Reduces dissolved iron that causes yellow stains and metallic taste.",
+    "features": [
+      "Removes dissolved iron",
+      "Prevents stains",
+      "Protects RO membrane",
+      "10-inch size"
+    ],
+    "price": 999,
+    "mrp": 1499,
+    "stock": 270,
+    "rating": 4.3,
+    "reviews": 1898,
+    "warrantyMonths": 6,
+    "active": true,
+    "imageUrl": "",
+    "imagePrompt": "Professional product photo of a white and orange iron removal water filter cartridge with a cylindrical housing, front three-quarter view, pure white seamless background, soft diffused studio lighting, sharp focus, high detail, photorealistic e-commerce product photography, no text, no logo, no watermark",
+    "dealer": {
+      "price": 720,
+      "minQty": 20
+    }
+  },
+  {
+    "id": "aqp-anti-scalant-ball-filter",
+    "name": "AquaPure Anti-Scalant Ball Filter",
+    "slug": "aquapure-anti-scalant-ball-filter",
+    "category": "filter",
+    "brand": "AquaPure",
+    "description": "Prevents scale build-up on membranes and heating elements in hard water.",
+    "features": [
+      "Prevents scaling",
+      "Extends membrane life",
+      "Hard-water areas",
+      "Refillable"
+    ],
+    "price": 399,
+    "mrp": 599,
+    "stock": 121,
+    "rating": 4.8,
+    "reviews": 1118,
+    "warrantyMonths": 6,
+    "active": true,
+    "imageUrl": "",
+    "imagePrompt": "Professional product photo of a clear inline filter housing filled with white anti-scalant polyphosphate balls, front three-quarter view, pure white seamless background, soft diffused studio lighting, sharp focus, high detail, photorealistic e-commerce product photography, no text, no logo, no watermark",
+    "dealer": {
+      "price": 290,
+      "minQty": 20
+    }
+  },
+  {
+    "id": "aqp-smps-adapter-24v-2-5a",
+    "name": "AquaPure SMPS Adapter 24V 2.5A",
+    "slug": "aquapure-smps-adapter-24v-2-5a",
+    "category": "spare",
+    "brand": "AquaPure",
+    "description": "Stable 24 V power supply for booster pumps and solenoid valves.",
+    "features": [
+      "Universal fit for most RO purifiers",
+      "Food-grade / ISI-standard materials",
+      "Easy DIY replacement",
+      "Tested for leak-free use"
+    ],
+    "price": 549,
+    "mrp": 799,
+    "stock": 376,
+    "rating": 4.6,
+    "reviews": 2119,
+    "warrantyMonths": 6,
+    "active": true,
+    "imageUrl": "",
+    "imagePrompt": "Professional product photo of a black 24 volt 2.5 amp SMPS power adapter with DC cable for RO purifier, front three-quarter view, pure white seamless background, soft diffused studio lighting, sharp focus, high detail, photorealistic e-commerce product photography, no text, no logo, no watermark",
+    "dealer": {
+      "price": 380,
+      "minQty": 10
+    }
+  },
+  {
+    "id": "aqp-solenoid-valve-24v",
+    "name": "AquaPure Solenoid Valve 24V",
+    "slug": "aquapure-solenoid-valve-24v",
+    "category": "spare",
+    "brand": "AquaPure",
+    "description": "Controls water inlet automatically when the tank is full.",
+    "features": [
+      "Universal fit for most RO purifiers",
+      "Food-grade / ISI-standard materials",
+      "Easy DIY replacement",
+      "Tested for leak-free use"
+    ],
+    "price": 399,
+    "mrp": 599,
+    "stock": 587,
+    "rating": 4.0,
+    "reviews": 1262,
+    "warrantyMonths": 6,
+    "active": true,
+    "imageUrl": "",
+    "imagePrompt": "Professional product photo of a white plastic 24 volt RO solenoid valve with two push-fit ports and wire connectors, front three-quarter view, pure white seamless background, soft diffused studio lighting, sharp focus, high detail, photorealistic e-commerce product photography, no text, no logo, no watermark",
+    "dealer": {
+      "price": 280,
+      "minQty": 25
+    }
+  },
+  {
+    "id": "aqp-float-valve",
+    "name": "PureFlo Float Valve",
+    "slug": "pureflo-float-valve",
+    "category": "spare",
+    "brand": "PureFlo",
+    "description": "Stops filling when the storage tank is full; prevents overflow.",
+    "features": [
+      "Universal fit for most RO purifiers",
+      "Food-grade / ISI-standard materials",
+      "Easy DIY replacement",
+      "Tested for leak-free use"
+    ],
+    "price": 249,
+    "mrp": 399,
+    "stock": 550,
+    "rating": 4.5,
+    "reviews": 854,
+    "warrantyMonths": 6,
+    "active": true,
+    "imageUrl": "",
+    "imagePrompt": "Professional product photo of a white plastic water tank float valve with a round float and a push-fit inlet, front three-quarter view, pure white seamless background, soft diffused studio lighting, sharp focus, high detail, photorealistic e-commerce product photography, no text, no logo, no watermark",
+    "dealer": {
+      "price": 170,
+      "minQty": 25
+    }
+  },
+  {
+    "id": "aqp-chrome-purifier-tap",
+    "name": "PureFlo Chrome Purifier Tap",
+    "slug": "pureflo-chrome-purifier-tap",
+    "category": "spare",
+    "brand": "PureFlo",
+    "description": "Replacement tap for wall-mounted and under-sink purifiers.",
+    "features": [
+      "Universal fit for most RO purifiers",
+      "Food-grade / ISI-standard materials",
+      "Easy DIY replacement",
+      "Tested for leak-free use"
+    ],
+    "price": 349,
+    "mrp": 549,
+    "stock": 198,
+    "rating": 4.2,
+    "reviews": 701,
+    "warrantyMonths": 6,
+    "active": true,
+    "imageUrl": "",
+    "imagePrompt": "Professional product photo of a shiny chrome water purifier faucet tap with a curved spout and lever handle, front three-quarter view, pure white seamless background, soft diffused studio lighting, sharp focus, high detail, photorealistic e-commerce product photography, no text, no logo, no watermark",
+    "dealer": {
+      "price": 240,
+      "minQty": 25
+    }
+  },
+  {
+    "id": "aqp-flow-restrictor-450-ml",
+    "name": "HydroMax Flow Restrictor 450 ml",
+    "slug": "hydromax-flow-restrictor-450-ml",
+    "category": "spare",
+    "brand": "HydroMax",
+    "description": "Maintains correct reject-water pressure across the RO membrane.",
+    "features": [
+      "Universal fit for most RO purifiers",
+      "Food-grade / ISI-standard materials",
+      "Easy DIY replacement",
+      "Tested for leak-free use"
+    ],
+    "price": 149,
+    "mrp": 249,
+    "stock": 396,
+    "rating": 4.8,
+    "reviews": 2212,
+    "warrantyMonths": 6,
+    "active": true,
+    "imageUrl": "",
+    "imagePrompt": "Professional product photo of a small white inline RO flow restrictor 450 ml with push-fit tube ends, front three-quarter view, pure white seamless background, soft diffused studio lighting, sharp focus, high detail, photorealistic e-commerce product photography, no text, no logo, no watermark",
+    "dealer": {
+      "price": 100,
+      "minQty": 25
+    }
+  },
+  {
+    "id": "aqp-uv-lamp-11w-with-holder",
+    "name": "HydroMax UV Lamp 11W with Holder",
+    "slug": "hydromax-uv-lamp-11w-with-holder",
+    "category": "spare",
+    "brand": "HydroMax",
+    "description": "Replacement UV lamp for RO+UV and UV purifiers; replace yearly.",
+    "features": [
+      "Universal fit for most RO purifiers",
+      "Food-grade / ISI-standard materials",
+      "Easy DIY replacement",
+      "Tested for leak-free use"
+    ],
+    "price": 699,
+    "mrp": 999,
+    "stock": 590,
+    "rating": 3.9,
+    "reviews": 1367,
+    "warrantyMonths": 6,
+    "active": true,
+    "imageUrl": "",
+    "imagePrompt": "Professional product photo of a long thin 11 watt UV sterilisation lamp tube with a white plastic holder, front three-quarter view, pure white seamless background, soft diffused studio lighting, sharp focus, high detail, photorealistic e-commerce product photography, no text, no logo, no watermark",
+    "dealer": {
+      "price": 490,
+      "minQty": 10
+    }
+  },
+  {
+    "id": "aqp-ro-pipe-set-5-m-1-4",
+    "name": "ClearSip RO Pipe Set (5 m, 1/4\")",
+    "slug": "clearsip-ro-pipe-set-5-m-1-4",
+    "category": "spare",
+    "brand": "ClearSip",
+    "description": "Food-grade 1/4-inch tubing for purifier installation and repair.",
+    "features": [
+      "Universal fit for most RO purifiers",
+      "Food-grade / ISI-standard materials",
+      "Easy DIY replacement",
+      "Tested for leak-free use"
+    ],
+    "price": 199,
+    "mrp": 349,
+    "stock": 370,
+    "rating": 3.9,
+    "reviews": 1526,
+    "warrantyMonths": 6,
+    "active": true,
+    "imageUrl": "",
+    "imagePrompt": "Professional product photo of a coiled white quarter inch RO water pipe tubing set, 5 metres, front three-quarter view, pure white seamless background, soft diffused studio lighting, sharp focus, high detail, photorealistic e-commerce product photography, no text, no logo, no watermark",
+    "dealer": {
+      "price": 140,
+      "minQty": 25
+    }
+  },
+  {
+    "id": "aqp-inline-connector-pack-20-pcs",
+    "name": "ClearSip Inline Connector Pack (20 pcs)",
+    "slug": "clearsip-inline-connector-pack-20-pcs",
+    "category": "spare",
+    "brand": "ClearSip",
+    "description": "Elbows, tees and straight connectors for leak-free plumbing.",
+    "features": [
+      "Universal fit for most RO purifiers",
+      "Food-grade / ISI-standard materials",
+      "Easy DIY replacement",
+      "Tested for leak-free use"
+    ],
+    "price": 249,
+    "mrp": 399,
+    "stock": 569,
+    "rating": 4.8,
+    "reviews": 1299,
+    "warrantyMonths": 6,
+    "active": true,
+    "imageUrl": "",
+    "imagePrompt": "Professional product photo of a assorted white push-fit RO pipe connectors and elbows arranged in a neat group, front three-quarter view, pure white seamless background, soft diffused studio lighting, sharp focus, high detail, photorealistic e-commerce product photography, no text, no logo, no watermark",
+    "dealer": {
+      "price": 170,
+      "minQty": 25
+    }
+  },
+  {
+    "id": "aqp-auto-cut-off-pressure-switch",
+    "name": "AquaPure Auto Cut-Off Pressure Switch",
+    "slug": "aquapure-auto-cut-off-pressure-switch",
+    "category": "spare",
+    "brand": "AquaPure",
+    "description": "Cuts the pump off when inlet pressure drops; protects against dry running.",
+    "features": [
+      "Universal fit for most RO purifiers",
+      "Food-grade / ISI-standard materials",
+      "Easy DIY replacement",
+      "Tested for leak-free use"
+    ],
+    "price": 349,
+    "mrp": 499,
+    "stock": 242,
+    "rating": 4.0,
+    "reviews": 2363,
+    "warrantyMonths": 6,
+    "active": true,
+    "imageUrl": "",
+    "imagePrompt": "Professional product photo of a white RO low pressure auto cut off switch with two push-fit ports and black wires, front three-quarter view, pure white seamless background, soft diffused studio lighting, sharp focus, high detail, photorealistic e-commerce product photography, no text, no logo, no watermark",
+    "dealer": {
+      "price": 240,
+      "minQty": 25
+    }
+  },
+  {
+    "id": "aqp-diy-service-kit",
+    "name": "AquaPure DIY Service Kit",
+    "slug": "aquapure-diy-service-kit",
+    "category": "spare",
+    "brand": "AquaPure",
+    "description": "Everything needed for a home filter change: spanner, O-rings, tape and connectors.",
+    "features": [
+      "Universal fit for most RO purifiers",
+      "Food-grade / ISI-standard materials",
+      "Easy DIY replacement",
+      "Tested for leak-free use"
+    ],
+    "price": 1299,
+    "mrp": 1899,
+    "stock": 160,
+    "rating": 4.0,
+    "reviews": 2030,
+    "warrantyMonths": 6,
+    "active": true,
+    "imageUrl": "",
+    "imagePrompt": "Professional product photo of a water purifier service tool kit with filter housing spanner, teflon tape, spare O-rings and connectors laid out neatly, front three-quarter view, pure white seamless background, soft diffused studio lighting, sharp focus, high detail, photorealistic e-commerce product photography, no text, no logo, no watermark",
+    "dealer": {
+      "price": 910,
+      "minQty": 10
+    }
+  }
+]

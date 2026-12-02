@@ -1,0 +1,20 @@
+{
+  "name": "aquapure-automation",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "AquaPure daily AI Instagram poster + WhatsApp Status (WAHA) bonus",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "post": "node --env-file-if-exists=.env post-daily.mjs",
+    "post:dry": "DRY_RUN=1 node --env-file-if-exists=.env post-daily.mjs",
+    "post:mock": "MOCK=1 node post-daily.mjs",
+    "whatsapp": "node --env-file-if-exists=.env whatsapp-status.mjs",
+    "test": "node --test test/*.test.mjs"
+  },
+  "dependencies": {
+    "firebase-admin": "^14.5.1"
+  }
+}

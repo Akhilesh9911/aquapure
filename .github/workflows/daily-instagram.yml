@@ -1,0 +1,59 @@
+# Daily AI Instagram post for AquaPure (10:00 AM IST). Runs without any computer being on.
+#
+# Repository secrets (Settings → Secrets and variables → Actions):
+#   FIREBASE_SERVICE_ACCOUNT_JSON  full service-account JSON
+#   GROQ_API_KEY                   console.groq.com (free)
+#   CLOUDFLARE_ACCOUNT_ID, CLOUDFLARE_API_TOKEN   Workers AI (free tier) — image generation
+#   HF_TOKEN                       optional image fallback
+#   CLOUDINARY_CLOUD_NAME, CLOUDINARY_API_KEY, CLOUDINARY_API_SECRET
+#   IG_USER_ID, IG_ACCESS_TOKEN    Instagram professional account
+name: Daily Instagram Post
+
+on:
+  schedule:
+    - cron: '30 4 * * *' # 04:30 UTC = 10:00 IST
+  workflow_dispatch:
+    inputs:
+      product_id:
+        description: Force a specific product id (optional)
+        required: false
+      dry_run:
+        description: Generate everything but do not publish
+        type: boolean
+        default: false
+
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: automation/package-lock.json
+      - run: npm ci
+        working-directory: automation
+      - name: Generate and publish today's post
+        working-directory: automation
+        run: node post-daily.mjs
+        env:
+          DRY_RUN: ${{ inputs.dry_run && '1' || '' }}
+          PRODUCT_ID: ${{ inputs.product_id }}
+          FIREBASE_SERVICE_ACCOUNT_JSON: ${{ secrets.FIREBASE_SERVICE_ACCOUNT_JSON }}
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          HF_TOKEN: ${{ secrets.HF_TOKEN }}
+          CLOUDINARY_CLOUD_NAME: ${{ secrets.CLOUDINARY_CLOUD_NAME }}
+          CLOUDINARY_API_KEY: ${{ secrets.CLOUDINARY_API_KEY }}
+          CLOUDINARY_API_SECRET: ${{ secrets.CLOUDINARY_API_SECRET }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: post-output
+          path: automation/out
+          if-no-files-found: ignore

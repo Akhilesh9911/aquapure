@@ -1,0 +1,86 @@
+rules_version = '2';
+
+// AquaPure Firestore security rules.
+// Orders are created only by the server (firebase-admin bypasses rules), so clients can never set prices.
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    function signedIn() { return request.auth != null; }
+    function uid() { return request.auth.uid; }
+    function me() { return get(/databases/$(database)/documents/users/$(uid())).data; }
+    function isAdmin() { return signedIn() && exists(/databases/$(database)/documents/users/$(uid())) && me().role == 'admin'; }
+    function isApprovedDealer() {
+      return signedIn() && exists(/databases/$(database)/documents/users/$(uid()))
+        && me().role == 'dealer' && me().dealerStatus == 'approved';
+    }
+    function changedOnly(keys) { return request.resource.data.diff(resource.data).affectedKeys().hasOnly(keys); }
+
+    // ---------- users ----------
+    match /users/{userId} {
+      allow read: if signedIn() && (uid() == userId || isAdmin());
+
+      allow create: if signedIn() && uid() == userId
+        && request.resource.data.uid == userId
+        && (
+          (request.resource.data.role == 'customer' && !('dealerStatus' in request.resource.data))
+          || (request.resource.data.role == 'dealer' && request.resource.data.dealerStatus == 'pending')
+        );
+
+      // Users edit their own profile but never role / dealerStatus / uid.
+      allow update: if signedIn() && (
+        isAdmin()
+        || (uid() == userId && !request.resource.data.diff(resource.data).affectedKeys()
+              .hasAny(['role', 'dealerStatus', 'uid', 'createdAt']))
+      );
+      allow delete: if isAdmin();
+
+      match /notifications/{notificationId} {
+        allow read: if signedIn() && (uid() == userId || isAdmin());
+        allow update: if signedIn() && uid() == userId && changedOnly(['read']);
+        allow create, delete: if isAdmin();
+      }
+    }
+
+    // ---------- catalog ----------
+    match /products/{productId} {
+      allow read: if signedIn();
+      allow write: if isAdmin();
+    }
+
+    match /dealerPrices/{productId} {
+      allow read: if isApprovedDealer() || isAdmin();
+      allow write: if isAdmin();
+    }
+
+    // ---------- orders (server-created) ----------
+    match /orders/{orderId} {
+      allow read: if signedIn() && (resource.data.userId == uid() || isAdmin());
+      allow create: if false;
+      allow update: if isAdmin() && changedOnly(['status', 'statusHistory', 'updatedAt', 'payment']);
+      allow delete: if false;
+    }
+
+    // ---------- service desk ----------
+    match /serviceRequests/{requestId} {
+      allow read: if signedIn() && (resource.data.userId == uid() || isAdmin());
+
+      allow create: if signedIn()
+        && request.resource.data.userId == uid()
+        && request.resource.data.status == 'open'
+        && request.resource.data.type in ['installation', 'repair', 'filter_change', 'amc', 'inspection']
+        && request.resource.data.preferredDate is string
+        && request.resource.data.timeSlot is string;
+
+      allow update: if isAdmin()
+        || (signedIn() && resource.data.userId == uid() && resource.data.status == 'open'
+            && request.resource.data.status == 'cancelled' && changedOnly(['status', 'updatedAt']));
+      allow delete: if isAdmin();
+    }
+
+    // ---------- automation log ----------
+    match /instagramPosts/{postId} {
+      allow read: if isAdmin();
+      allow write: if false; // service account only
+    }
+  }
+}

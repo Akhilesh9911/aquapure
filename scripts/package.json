@@ -1,0 +1,19 @@
+{
+  "name": "aquapure-scripts",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "AquaPure catalog seed, demo users, AI product images",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "validate": "node validate-products.mjs",
+    "images": "node --env-file-if-exists=.env generate-images.mjs",
+    "seed": "node --env-file-if-exists=.env seed.mjs",
+    "make-admin": "node --env-file-if-exists=.env make-admin.mjs"
+  },
+  "dependencies": {
+    "firebase-admin": "^14.5.1"
+  }
+}
