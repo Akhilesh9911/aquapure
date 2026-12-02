@@ -16,11 +16,11 @@
     "price": 15999,
     "mrp": 21999,
     "stock": 106,
-    "rating": 4.0,
+    "rating": 4,
     "reviews": 1166,
     "warrantyMonths": 12,
     "active": true,
-    "imageUrl": "",
+    "imageUrl": "https://res.cloudinary.com/bm9iyjz9/image/upload/v1796204879/aquapure/products/aqp-ro-uv-elite-9l.jpg",
     "imagePrompt": "Professional product photo of a sleek glossy white wall-mounted RO+UV water purifier with a 9 litre transparent blue-tinted water tank, chrome dispensing tap and a small blue LED status panel, front three-quarter view, pure white seamless background, soft diffused studio lighting, sharp focus, high detail, photorealistic e-commerce product photography, no text, no logo, no watermark",
     "dealer": {
       "price": 12160,
@@ -48,7 +48,7 @@
     "reviews": 459,
     "warrantyMonths": 12,
     "active": true,
-    "imageUrl": "",
+    "imageUrl": "https://res.cloudinary.com/bm9iyjz9/image/upload/v1796205595/aquapure/products/aqp-ro-uv-copper-10l.jpg",
     "imagePrompt": "Professional product photo of a modern black and copper wall-mounted RO+UV water purifier with a copper-coloured front panel and a 10 litre storage tank, front three-quarter view, pure white seamless background, soft diffused studio lighting, sharp focus, high detail, photorealistic e-commerce product photography, no text, no logo, no watermark",
     "dealer": {
       "price": 14060,
@@ -76,7 +76,7 @@
     "reviews": 2273,
     "warrantyMonths": 12,
     "active": true,
-    "imageUrl": "",
+    "imageUrl": "https://res.cloudinary.com/bm9iyjz9/image/upload/v1796205606/aquapure/products/aqp-alkaline-ro-8l.jpg",
     "imagePrompt": "Professional product photo of a premium matte grey countertop alkaline RO water purifier with a touch control display on top and an 8 litre tank, front three-quarter view, pure white seamless background, soft diffused studio lighting, sharp focus, high detail, photorealistic e-commerce product photography, no text, no logo, no watermark",
     "dealer": {
       "price": 16720,
@@ -104,7 +104,7 @@
     "reviews": 170,
     "warrantyMonths": 12,
     "active": true,
-    "imageUrl": "",
+    "imageUrl": "https://res.cloudinary.com/bm9iyjz9/image/upload/v1796205611/aquapure/products/aqp-ro-basic-7l.jpg",
     "imagePrompt": "Professional product photo of a compact white and light blue wall-mounted RO water purifier with a 7 litre tank and a simple front tap, front three-quarter view, pure white seamless background, soft diffused studio lighting, sharp focus, high detail, photorealistic e-commerce product photography, no text, no logo, no watermark",
     "dealer": {
       "price": 6840,
@@ -128,11 +128,11 @@
     "price": 12999,
     "mrp": 16999,
     "stock": 28,
-    "rating": 4.0,
+    "rating": 4,
     "reviews": 992,
     "warrantyMonths": 12,
     "active": true,
-    "imageUrl": "",
+    "imageUrl": "https://res.cloudinary.com/bm9iyjz9/image/upload/v1796205618/aquapure/products/aqp-ro-uv-smart-8l.jpg",
     "imagePrompt": "Professional product photo of a white wall-mounted RO+UV water purifier with a transparent front window showing the tank and a teal accent stripe, front three-quarter view, pure white seamless background, soft diffused studio lighting, sharp focus, high detail, photorealistic e-commerce product photography, no text, no logo, no watermark",
     "dealer": {
       "price": 9880,
@@ -160,7 +160,7 @@
     "reviews": 2338,
     "warrantyMonths": 12,
     "active": true,
-    "imageUrl": "",
+    "imageUrl": "https://res.cloudinary.com/bm9iyjz9/image/upload/v1796205623/aquapure/products/aqp-uv-uf-gravity-free-6l.jpg",
     "imagePrompt": "Professional product photo of a slim white wall-mounted UV+UF water purifier with a narrow body and a small chrome tap, front three-quarter view, pure white seamless background, soft diffused studio lighting, sharp focus, high detail, photorealistic e-commerce product photography, no text, no logo, no watermark",
     "dealer": {
       "price": 5320,
@@ -188,7 +188,7 @@
     "reviews": 2272,
     "warrantyMonths": 12,
     "active": true,
-    "imageUrl": "",
+    "imageUrl": "https://res.cloudinary.com/bm9iyjz9/image/upload/v1796205630/aquapure/products/aqp-ro-uv-pro-12l.jpg",
     "imagePrompt": "Professional product photo of a large white and silver wall-mounted RO+UV water purifier with a 12 litre tank and a stainless steel tap, front three-quarter view, pure white seamless background, soft diffused studio lighting, sharp focus, high detail, photorealistic e-commerce product photography, no text, no logo, no watermark",
     "dealer": {
       "price": 15200,
@@ -216,7 +216,7 @@
     "reviews": 1179,
     "warrantyMonths": 12,
     "active": true,
-    "imageUrl": "",
+    "imageUrl": "https://res.cloudinary.com/bm9iyjz9/image/upload/v1796205643/aquapure/products/aqp-under-sink-ro-10l.jpg",
     "imagePrompt": "Professional product photo of a under-sink RO water purification system with a white tank, three blue filter housings and a chrome gooseneck faucet, front three-quarter view, pure white seamless background, soft diffused studio lighting, sharp focus, high detail, photorealistic e-commerce product photography, no text, no logo, no watermark",
     "dealer": {
       "price": 12540,
@@ -244,7 +244,7 @@
     "reviews": 693,
     "warrantyMonths": 12,
     "active": true,
-    "imageUrl": "",
+    "imageUrl": "https://res.cloudinary.com/bm9iyjz9/image/upload/v1796205652/aquapure/products/aqp-ro-uv-uf-hot-ambient-8l.jpg",
     "imagePrompt": "Professional product photo of a white countertop RO water purifier with two taps for hot and ambient water and a red-blue indicator display, front three-quarter view, pure white seamless background, soft diffused studio lighting, sharp focus, high detail, photorealistic e-commerce product photography, no text, no logo, no watermark",
     "dealer": {
       "price": 19000,
@@ -272,7 +272,7 @@
     "reviews": 1178,
     "warrantyMonths": 12,
     "active": true,
-    "imageUrl": "",
+    "imageUrl": "https://res.cloudinary.com/bm9iyjz9/image/upload/v1796205663/aquapure/products/aqp-ro-mineral-9l.jpg",
     "imagePrompt": "Professional product photo of a glossy white wall-mounted RO water purifier with a light green accent panel and a 9 litre tank, front three-quarter view, pure white seamless background, soft diffused studio lighting, sharp focus, high detail, photorealistic e-commerce product photography, no text, no logo, no watermark",
     "dealer": {
       "price": 10260,
@@ -300,7 +300,7 @@
     "reviews": 1418,
     "warrantyMonths": 12,
     "active": true,
-    "imageUrl": "",
+    "imageUrl": "https://res.cloudinary.com/bm9iyjz9/image/upload/v1796205668/aquapure/products/aqp-uv-compact-5l.jpg",
     "imagePrompt": "Professional product photo of a small white compact UV water purifier with a 5 litre tank and a rounded front, front three-quarter view, pure white seamless background, soft diffused studio lighting, sharp focus, high detail, photorealistic e-commerce product photography, no text, no logo, no watermark",
     "dealer": {
       "price": 4180,
@@ -324,11 +324,11 @@
     "price": 15499,
     "mrp": 19999,
     "stock": 38,
-    "rating": 4.0,
+    "rating": 4,
     "reviews": 436,
     "warrantyMonths": 12,
     "active": true,
-    "imageUrl": "",
+    "imageUrl": "https://res.cloudinary.com/bm9iyjz9/image/upload/v1796205673/aquapure/products/aqp-ro-uv-zinc-10l.jpg",
     "imagePrompt": "Professional product photo of a white and steel-grey wall-mounted RO+UV water purifier with a 10 litre tank and a metallic front strip, front three-quarter view, pure white seamless background, soft diffused studio lighting, sharp focus, high detail, photorealistic e-commerce product photography, no text, no logo, no watermark",
     "dealer": {
       "price": 11780,
@@ -356,7 +356,7 @@
     "reviews": 1123,
     "warrantyMonths": 12,
     "active": true,
-    "imageUrl": "",
+    "imageUrl": "https://res.cloudinary.com/bm9iyjz9/image/upload/v1796205678/aquapure/products/aqp-commercial-ro-25-lph.jpg",
     "imagePrompt": "Professional product photo of a floor-standing commercial RO water purifier with a stainless steel frame, multiple blue filter housings and a pressure gauge, front three-quarter view, pure white seamless background, soft diffused studio lighting, sharp focus, high detail, photorealistic e-commerce product photography, no text, no logo, no watermark",
     "dealer": {
       "price": 26600,
@@ -384,7 +384,7 @@
     "reviews": 1921,
     "warrantyMonths": 12,
     "active": true,
-    "imageUrl": "",
+    "imageUrl": "https://res.cloudinary.com/bm9iyjz9/image/upload/v1796205683/aquapure/products/aqp-ro-uv-copper-slim-7l.jpg",
     "imagePrompt": "Professional product photo of a slim tall white wall-mounted RO+UV purifier with a copper coloured tap and a 7 litre tank, front three-quarter view, pure white seamless background, soft diffused studio lighting, sharp focus, high detail, photorealistic e-commerce product photography, no text, no logo, no watermark",
     "dealer": {
       "price": 9120,
@@ -408,11 +408,11 @@
     "price": 22999,
     "mrp": 29999,
     "stock": 93,
-    "rating": 4.0,
+    "rating": 4,
     "reviews": 1590,
     "warrantyMonths": 12,
     "active": true,
-    "imageUrl": "",
+    "imageUrl": "https://res.cloudinary.com/bm9iyjz9/image/upload/v1796205689/aquapure/products/aqp-smart-wi-fi-ro-9l.jpg",
     "imagePrompt": "Professional product photo of a modern black glass-front smart RO water purifier with a glowing blue ring light and a 9 litre tank, front three-quarter view, pure white seamless background, soft diffused studio lighting, sharp focus, high detail, photorealistic e-commerce product photography, no text, no logo, no watermark",
     "dealer": {
       "price": 17480,
@@ -440,7 +440,7 @@
     "reviews": 1521,
     "warrantyMonths": 12,
     "active": true,
-    "imageUrl": "",
+    "imageUrl": "https://res.cloudinary.com/bm9iyjz9/image/upload/v1796205693/aquapure/products/aqp-hot-cold-floor-dispenser.jpg",
     "imagePrompt": "Professional product photo of a tall white floor-standing hot and cold water dispenser with a top-loading 20 litre blue water bottle, red and blue taps, front three-quarter view, pure white seamless background, soft diffused studio lighting, sharp focus, high detail, photorealistic e-commerce product photography, no text, no logo, no watermark",
     "dealer": {
       "price": 8970,
@@ -468,7 +468,7 @@
     "reviews": 324,
     "warrantyMonths": 12,
     "active": true,
-    "imageUrl": "",
+    "imageUrl": "https://res.cloudinary.com/bm9iyjz9/image/upload/v1796205701/aquapure/products/aqp-countertop-hot-cold-dispenser.jpg",
     "imagePrompt": "Professional product photo of a compact white countertop hot and cold water dispenser with red and blue push taps and a 20 litre bottle on top, front three-quarter view, pure white seamless background, soft diffused studio lighting, sharp focus, high detail, photorealistic e-commerce product photography, no text, no logo, no watermark",
     "dealer": {
       "price": 5850,
@@ -496,7 +496,7 @@
     "reviews": 1225,
     "warrantyMonths": 12,
     "active": true,
-    "imageUrl": "",
+    "imageUrl": "https://res.cloudinary.com/bm9iyjz9/image/upload/v1796205706/aquapure/products/aqp-bottom-load-dispenser-with-fridge.jpg",
     "imagePrompt": "Professional product photo of a stainless steel floor-standing bottom-load water dispenser with three taps and a small refrigerator cabinet below, front three-quarter view, pure white seamless background, soft diffused studio lighting, sharp focus, high detail, photorealistic e-commerce product photography, no text, no logo, no watermark",
     "dealer": {
       "price": 13260,
@@ -524,7 +524,7 @@
     "reviews": 453,
     "warrantyMonths": 12,
     "active": true,
-    "imageUrl": "",
+    "imageUrl": "https://res.cloudinary.com/bm9iyjz9/image/upload/v1796205710/aquapure/products/aqp-normal-cold-dispenser.jpg",
     "imagePrompt": "Professional product photo of a white and grey floor-standing water dispenser with two taps for normal and cold water and a water bottle on top, front three-quarter view, pure white seamless background, soft diffused studio lighting, sharp focus, high detail, photorealistic e-commerce product photography, no text, no logo, no watermark",
     "dealer": {
       "price": 7020,
@@ -552,7 +552,7 @@
     "reviews": 1534,
     "warrantyMonths": 12,
     "active": true,
-    "imageUrl": "",
+    "imageUrl": "https://res.cloudinary.com/bm9iyjz9/image/upload/v1796205714/aquapure/products/aqp-stainless-steel-office-dispenser.jpg",
     "imagePrompt": "Professional product photo of a brushed stainless steel floor-standing office water dispenser with three taps and a drip tray, front three-quarter view, pure white seamless background, soft diffused studio lighting, sharp focus, high detail, photorealistic e-commerce product photography, no text, no logo, no watermark",
     "dealer": {
       "price": 10920,
@@ -580,7 +580,7 @@
     "reviews": 898,
     "warrantyMonths": 12,
     "active": true,
-    "imageUrl": "",
+    "imageUrl": "https://res.cloudinary.com/bm9iyjz9/image/upload/v1796205718/aquapure/products/aqp-tabletop-cold-dispenser.jpg",
     "imagePrompt": "Professional product photo of a small black and silver tabletop cold water dispenser with a single blue tap and a 20 litre bottle, front three-quarter view, pure white seamless background, soft diffused studio lighting, sharp focus, high detail, photorealistic e-commerce product photography, no text, no logo, no watermark",
     "dealer": {
       "price": 5070,
@@ -608,7 +608,7 @@
     "reviews": 332,
     "warrantyMonths": 12,
     "active": true,
-    "imageUrl": "",
+    "imageUrl": "https://res.cloudinary.com/bm9iyjz9/image/upload/v1796205722/aquapure/products/aqp-pou-dispenser-with-ro.jpg",
     "imagePrompt": "Professional product photo of a sleek white point-of-use water dispenser with built-in RO purification, two taps and no bottle, front three-quarter view, pure white seamless background, soft diffused studio lighting, sharp focus, high detail, photorealistic e-commerce product photography, no text, no logo, no watermark",
     "dealer": {
       "price": 15600,
@@ -636,7 +636,7 @@
     "reviews": 2227,
     "warrantyMonths": 12,
     "active": true,
-    "imageUrl": "",
+    "imageUrl": "https://res.cloudinary.com/bm9iyjz9/image/upload/v1796205726/aquapure/products/aqp-kids-safe-hot-cold-dispenser.jpg",
     "imagePrompt": "Professional product photo of a white floor-standing hot and cold water dispenser with a child lock button on the red tap and a bottle on top, front three-quarter view, pure white seamless background, soft diffused studio lighting, sharp focus, high detail, photorealistic e-commerce product photography, no text, no logo, no watermark",
     "dealer": {
       "price": 7800,
@@ -664,7 +664,7 @@
     "reviews": 1933,
     "warrantyMonths": 12,
     "active": true,
-    "imageUrl": "",
+    "imageUrl": "https://res.cloudinary.com/bm9iyjz9/image/upload/v1796205731/aquapure/products/aqp-ro-booster-pump-24v-75-gpd.jpg",
     "imagePrompt": "Professional product photo of a black diaphragm RO booster pump motor with a white pump head and two push-fit water ports, front three-quarter view, pure white seamless background, soft diffused studio lighting, sharp focus, high detail, photorealistic e-commerce product photography, no text, no logo, no watermark",
     "dealer": {
       "price": 1120,
@@ -692,7 +692,7 @@
     "reviews": 2321,
     "warrantyMonths": 12,
     "active": true,
-    "imageUrl": "",
+    "imageUrl": "https://res.cloudinary.com/bm9iyjz9/image/upload/v1796205736/aquapure/products/aqp-ro-booster-pump-36v-100-gpd.jpg",
     "imagePrompt": "Professional product photo of a black and grey diaphragm RO booster pump with a large motor and white pump head, front three-quarter view, pure white seamless background, soft diffused studio lighting, sharp focus, high detail, photorealistic e-commerce product photography, no text, no logo, no watermark",
     "dealer": {
       "price": 1420,
@@ -720,7 +720,7 @@
     "reviews": 269,
     "warrantyMonths": 12,
     "active": true,
-    "imageUrl": "",
+    "imageUrl": "https://res.cloudinary.com/bm9iyjz9/image/upload/v1796205741/aquapure/products/aqp-silent-booster-pump-24v.jpg",
     "imagePrompt": "Professional product photo of a compact white silent RO booster pump with rubber mounting feet and two quick-connect ports, front three-quarter view, pure white seamless background, soft diffused studio lighting, sharp focus, high detail, photorealistic e-commerce product photography, no text, no logo, no watermark",
     "dealer": {
       "price": 1270,
@@ -748,7 +748,7 @@
     "reviews": 1332,
     "warrantyMonths": 12,
     "active": true,
-    "imageUrl": "",
+    "imageUrl": "https://res.cloudinary.com/bm9iyjz9/image/upload/v1796205746/aquapure/products/aqp-booster-pump-48v-commercial.jpg",
     "imagePrompt": "Professional product photo of a heavy duty black commercial RO booster pump with a metal bracket and large pump head, front three-quarter view, pure white seamless background, soft diffused studio lighting, sharp focus, high detail, photorealistic e-commerce product photography, no text, no logo, no watermark",
     "dealer": {
       "price": 2620,
@@ -776,7 +776,7 @@
     "reviews": 904,
     "warrantyMonths": 12,
     "active": true,
-    "imageUrl": "",
+    "imageUrl": "https://res.cloudinary.com/bm9iyjz9/image/upload/v1796205750/aquapure/products/aqp-pressure-booster-pump-0-5-hp.jpg",
     "imagePrompt": "Professional product photo of a blue cast-iron domestic pressure booster water pump with a small pressure tank and brass fittings, front three-quarter view, pure white seamless background, soft diffused studio lighting, sharp focus, high detail, photorealistic e-commerce product photography, no text, no logo, no watermark",
     "dealer": {
       "price": 4500,
@@ -804,7 +804,7 @@
     "reviews": 1328,
     "warrantyMonths": 12,
     "active": true,
-    "imageUrl": "",
+    "imageUrl": "https://res.cloudinary.com/bm9iyjz9/image/upload/v1796205755/aquapure/products/aqp-automatic-pressure-pump-0-25-hp.jpg",
     "imagePrompt": "Professional product photo of a compact blue automatic water pressure pump with a round pressure switch on top, front three-quarter view, pure white seamless background, soft diffused studio lighting, sharp focus, high detail, photorealistic e-commerce product photography, no text, no logo, no watermark",
     "dealer": {
       "price": 3370,
@@ -832,7 +832,7 @@
     "reviews": 1660,
     "warrantyMonths": 12,
     "active": true,
-    "imageUrl": "",
+    "imageUrl": "https://res.cloudinary.com/bm9iyjz9/image/upload/v1796205759/aquapure/products/aqp-ro-pump-24v-with-smps-combo.jpg",
     "imagePrompt": "Professional product photo of a black RO booster pump placed next to a black 24 volt SMPS power adapter with cable, front three-quarter view, pure white seamless background, soft diffused studio lighting, sharp focus, high detail, photorealistic e-commerce product photography, no text, no logo, no watermark",
     "dealer": {
       "price": 1650,
@@ -860,7 +860,7 @@
     "reviews": 1919,
     "warrantyMonths": 12,
     "active": true,
-    "imageUrl": "",
+    "imageUrl": "https://res.cloudinary.com/bm9iyjz9/image/upload/v1796205763/aquapure/products/aqp-mini-booster-pump-12v.jpg",
     "imagePrompt": "Professional product photo of a small black 12 volt mini water booster pump with two white push-fit ports, front three-quarter view, pure white seamless background, soft diffused studio lighting, sharp focus, high detail, photorealistic e-commerce product photography, no text, no logo, no watermark",
     "dealer": {
       "price": 970,
@@ -887,7 +887,7 @@
     "reviews": 1050,
     "warrantyMonths": 6,
     "active": true,
-    "imageUrl": "",
+    "imageUrl": "https://res.cloudinary.com/bm9iyjz9/image/upload/v1796205767/aquapure/products/aqp-sediment-filter-10-5-micron.jpg",
     "imagePrompt": "Professional product photo of a white 10 inch spun polypropylene sediment filter cartridge with a textured fibrous surface, front three-quarter view, pure white seamless background, soft diffused studio lighting, sharp focus, high detail, photorealistic e-commerce product photography, no text, no logo, no watermark",
     "dealer": {
       "price": 180,
@@ -914,7 +914,7 @@
     "reviews": 1116,
     "warrantyMonths": 6,
     "active": true,
-    "imageUrl": "",
+    "imageUrl": "https://res.cloudinary.com/bm9iyjz9/image/upload/v1796205771/aquapure/products/aqp-pre-carbon-block-filter-10.jpg",
     "imagePrompt": "Professional product photo of a black activated carbon block water filter cartridge 10 inch with white end caps, front three-quarter view, pure white seamless background, soft diffused studio lighting, sharp focus, high detail, photorealistic e-commerce product photography, no text, no logo, no watermark",
     "dealer": {
       "price": 320,
@@ -941,7 +941,7 @@
     "reviews": 1675,
     "warrantyMonths": 6,
     "active": true,
-    "imageUrl": "",
+    "imageUrl": "https://res.cloudinary.com/bm9iyjz9/image/upload/v1796205775/aquapure/products/aqp-post-carbon-inline-filter.jpg",
     "imagePrompt": "Professional product photo of a white inline post carbon water filter cartridge tube with push-fit connectors on both ends, front three-quarter view, pure white seamless background, soft diffused studio lighting, sharp focus, high detail, photorealistic e-commerce product photography, no text, no logo, no watermark",
     "dealer": {
       "price": 250,
@@ -968,7 +968,7 @@
     "reviews": 606,
     "warrantyMonths": 6,
     "active": true,
-    "imageUrl": "",
+    "imageUrl": "https://res.cloudinary.com/bm9iyjz9/image/upload/v1796205779/aquapure/products/aqp-ro-membrane-75-gpd.jpg",
     "imagePrompt": "Professional product photo of a white RO membrane cylinder 75 GPD with a blue label band and black rubber seal, front three-quarter view, pure white seamless background, soft diffused studio lighting, sharp focus, high detail, photorealistic e-commerce product photography, no text, no logo, no watermark",
     "dealer": {
       "price": 1370,
@@ -995,7 +995,7 @@
     "reviews": 232,
     "warrantyMonths": 6,
     "active": true,
-    "imageUrl": "",
+    "imageUrl": "https://res.cloudinary.com/bm9iyjz9/image/upload/v1796205783/aquapure/products/aqp-ro-membrane-80-gpd.jpg",
     "imagePrompt": "Professional product photo of a white RO membrane cylinder 80 GPD with a teal label band, front three-quarter view, pure white seamless background, soft diffused studio lighting, sharp focus, high detail, photorealistic e-commerce product photography, no text, no logo, no watermark",
     "dealer": {
       "price": 1510,
@@ -1018,11 +1018,11 @@
     "price": 2499,
     "mrp": 3499,
     "stock": 560,
-    "rating": 4.0,
+    "rating": 4,
     "reviews": 695,
     "warrantyMonths": 6,
     "active": true,
-    "imageUrl": "",
+    "imageUrl": "https://res.cloudinary.com/bm9iyjz9/image/upload/v1796205787/aquapure/products/aqp-ro-membrane-100-gpd.jpg",
     "imagePrompt": "Professional product photo of a white RO membrane cylinder 100 GPD with a silver label band, front three-quarter view, pure white seamless background, soft diffused studio lighting, sharp focus, high detail, photorealistic e-commerce product photography, no text, no logo, no watermark",
     "dealer": {
       "price": 1800,
@@ -1049,7 +1049,7 @@
     "reviews": 300,
     "warrantyMonths": 6,
     "active": true,
-    "imageUrl": "",
+    "imageUrl": "https://res.cloudinary.com/bm9iyjz9/image/upload/v1796205791/aquapure/products/aqp-uf-membrane-cartridge.jpg",
     "imagePrompt": "Professional product photo of a transparent UF ultrafiltration membrane cartridge showing white hollow fibres inside, front three-quarter view, pure white seamless background, soft diffused studio lighting, sharp focus, high detail, photorealistic e-commerce product photography, no text, no logo, no watermark",
     "dealer": {
       "price": 500,
@@ -1076,7 +1076,7 @@
     "reviews": 1957,
     "warrantyMonths": 6,
     "active": true,
-    "imageUrl": "",
+    "imageUrl": "https://res.cloudinary.com/bm9iyjz9/image/upload/v1796205795/aquapure/products/aqp-mineral-cartridge.jpg",
     "imagePrompt": "Professional product photo of a white inline mineral cartridge filter with small coloured mineral balls visible through a clear window, front three-quarter view, pure white seamless background, soft diffused studio lighting, sharp focus, high detail, photorealistic e-commerce product photography, no text, no logo, no watermark",
     "dealer": {
       "price": 400,
@@ -1103,7 +1103,7 @@
     "reviews": 2306,
     "warrantyMonths": 6,
     "active": true,
-    "imageUrl": "",
+    "imageUrl": "https://res.cloudinary.com/bm9iyjz9/image/upload/v1796205800/aquapure/products/aqp-alkaline-cartridge-ph.jpg",
     "imagePrompt": "Professional product photo of a white inline alkaline water filter cartridge with a light blue band and push-fit ends, front three-quarter view, pure white seamless background, soft diffused studio lighting, sharp focus, high detail, photorealistic e-commerce product photography, no text, no logo, no watermark",
     "dealer": {
       "price": 470,
@@ -1130,7 +1130,7 @@
     "reviews": 509,
     "warrantyMonths": 6,
     "active": true,
-    "imageUrl": "",
+    "imageUrl": "https://res.cloudinary.com/bm9iyjz9/image/upload/v1796205805/aquapure/products/aqp-copper-infusion-cartridge.jpg",
     "imagePrompt": "Professional product photo of a copper coloured inline copper infusion water filter cartridge with metallic finish, front three-quarter view, pure white seamless background, soft diffused studio lighting, sharp focus, high detail, photorealistic e-commerce product photography, no text, no logo, no watermark",
     "dealer": {
       "price": 540,
@@ -1157,7 +1157,7 @@
     "reviews": 1132,
     "warrantyMonths": 6,
     "active": true,
-    "imageUrl": "",
+    "imageUrl": "https://res.cloudinary.com/bm9iyjz9/image/upload/v1796205811/aquapure/products/aqp-complete-filter-kit-sediment-carbon-post.jpg",
     "imagePrompt": "Professional product photo of a set of three water filter cartridges: white sediment filter, black carbon block and white inline post carbon filter arranged together, front three-quarter view, pure white seamless background, soft diffused studio lighting, sharp focus, high detail, photorealistic e-commerce product photography, no text, no logo, no watermark",
     "dealer": {
       "price": 650,
@@ -1184,7 +1184,7 @@
     "reviews": 496,
     "warrantyMonths": 6,
     "active": true,
-    "imageUrl": "",
+    "imageUrl": "https://res.cloudinary.com/bm9iyjz9/image/upload/v1796205815/aquapure/products/aqp-spun-filter-20-jumbo.jpg",
     "imagePrompt": "Professional product photo of a large 20 inch white spun sediment filter cartridge, jumbo size, front three-quarter view, pure white seamless background, soft diffused studio lighting, sharp focus, high detail, photorealistic e-commerce product photography, no text, no logo, no watermark",
     "dealer": {
       "price": 430,
@@ -1211,7 +1211,7 @@
     "reviews": 1898,
     "warrantyMonths": 6,
     "active": true,
-    "imageUrl": "",
+    "imageUrl": "https://res.cloudinary.com/bm9iyjz9/image/upload/v1796205820/aquapure/products/aqp-iron-removal-filter.jpg",
     "imagePrompt": "Professional product photo of a white and orange iron removal water filter cartridge with a cylindrical housing, front three-quarter view, pure white seamless background, soft diffused studio lighting, sharp focus, high detail, photorealistic e-commerce product photography, no text, no logo, no watermark",
     "dealer": {
       "price": 720,
@@ -1238,7 +1238,7 @@
     "reviews": 1118,
     "warrantyMonths": 6,
     "active": true,
-    "imageUrl": "",
+    "imageUrl": "https://res.cloudinary.com/bm9iyjz9/image/upload/v1796205825/aquapure/products/aqp-anti-scalant-ball-filter.jpg",
     "imagePrompt": "Professional product photo of a clear inline filter housing filled with white anti-scalant polyphosphate balls, front three-quarter view, pure white seamless background, soft diffused studio lighting, sharp focus, high detail, photorealistic e-commerce product photography, no text, no logo, no watermark",
     "dealer": {
       "price": 290,
@@ -1265,7 +1265,7 @@
     "reviews": 2119,
     "warrantyMonths": 6,
     "active": true,
-    "imageUrl": "",
+    "imageUrl": "https://res.cloudinary.com/bm9iyjz9/image/upload/v1796204925/aquapure/products/aqp-smps-adapter-24v-2-5a.jpg",
     "imagePrompt": "Professional product photo of a black 24 volt 2.5 amp SMPS power adapter with DC cable for RO purifier, front three-quarter view, pure white seamless background, soft diffused studio lighting, sharp focus, high detail, photorealistic e-commerce product photography, no text, no logo, no watermark",
     "dealer": {
       "price": 380,
@@ -1288,11 +1288,11 @@
     "price": 399,
     "mrp": 599,
     "stock": 587,
-    "rating": 4.0,
+    "rating": 4,
     "reviews": 1262,
     "warrantyMonths": 6,
     "active": true,
-    "imageUrl": "",
+    "imageUrl": "https://res.cloudinary.com/bm9iyjz9/image/upload/v1796205830/aquapure/products/aqp-solenoid-valve-24v.jpg",
     "imagePrompt": "Professional product photo of a white plastic 24 volt RO solenoid valve with two push-fit ports and wire connectors, front three-quarter view, pure white seamless background, soft diffused studio lighting, sharp focus, high detail, photorealistic e-commerce product photography, no text, no logo, no watermark",
     "dealer": {
       "price": 280,
@@ -1319,7 +1319,7 @@
     "reviews": 854,
     "warrantyMonths": 6,
     "active": true,
-    "imageUrl": "",
+    "imageUrl": "https://res.cloudinary.com/bm9iyjz9/image/upload/v1796205834/aquapure/products/aqp-float-valve.jpg",
     "imagePrompt": "Professional product photo of a white plastic water tank float valve with a round float and a push-fit inlet, front three-quarter view, pure white seamless background, soft diffused studio lighting, sharp focus, high detail, photorealistic e-commerce product photography, no text, no logo, no watermark",
     "dealer": {
       "price": 170,
@@ -1346,7 +1346,7 @@
     "reviews": 701,
     "warrantyMonths": 6,
     "active": true,
-    "imageUrl": "",
+    "imageUrl": "https://res.cloudinary.com/bm9iyjz9/image/upload/v1796205840/aquapure/products/aqp-chrome-purifier-tap.jpg",
     "imagePrompt": "Professional product photo of a shiny chrome water purifier faucet tap with a curved spout and lever handle, front three-quarter view, pure white seamless background, soft diffused studio lighting, sharp focus, high detail, photorealistic e-commerce product photography, no text, no logo, no watermark",
     "dealer": {
       "price": 240,
@@ -1373,7 +1373,7 @@
     "reviews": 2212,
     "warrantyMonths": 6,
     "active": true,
-    "imageUrl": "",
+    "imageUrl": "https://res.cloudinary.com/bm9iyjz9/image/upload/v1796205845/aquapure/products/aqp-flow-restrictor-450-ml.jpg",
     "imagePrompt": "Professional product photo of a small white inline RO flow restrictor 450 ml with push-fit tube ends, front three-quarter view, pure white seamless background, soft diffused studio lighting, sharp focus, high detail, photorealistic e-commerce product photography, no text, no logo, no watermark",
     "dealer": {
       "price": 100,
@@ -1400,7 +1400,7 @@
     "reviews": 1367,
     "warrantyMonths": 6,
     "active": true,
-    "imageUrl": "",
+    "imageUrl": "https://res.cloudinary.com/bm9iyjz9/image/upload/v1796205848/aquapure/products/aqp-uv-lamp-11w-with-holder.jpg",
     "imagePrompt": "Professional product photo of a long thin 11 watt UV sterilisation lamp tube with a white plastic holder, front three-quarter view, pure white seamless background, soft diffused studio lighting, sharp focus, high detail, photorealistic e-commerce product photography, no text, no logo, no watermark",
     "dealer": {
       "price": 490,
@@ -1427,7 +1427,7 @@
     "reviews": 1526,
     "warrantyMonths": 6,
     "active": true,
-    "imageUrl": "",
+    "imageUrl": "https://res.cloudinary.com/bm9iyjz9/image/upload/v1796205852/aquapure/products/aqp-ro-pipe-set-5-m-1-4.jpg",
     "imagePrompt": "Professional product photo of a coiled white quarter inch RO water pipe tubing set, 5 metres, front three-quarter view, pure white seamless background, soft diffused studio lighting, sharp focus, high detail, photorealistic e-commerce product photography, no text, no logo, no watermark",
     "dealer": {
       "price": 140,
@@ -1454,7 +1454,7 @@
     "reviews": 1299,
     "warrantyMonths": 6,
     "active": true,
-    "imageUrl": "",
+    "imageUrl": "https://res.cloudinary.com/bm9iyjz9/image/upload/v1796205859/aquapure/products/aqp-inline-connector-pack-20-pcs.jpg",
     "imagePrompt": "Professional product photo of a assorted white push-fit RO pipe connectors and elbows arranged in a neat group, front three-quarter view, pure white seamless background, soft diffused studio lighting, sharp focus, high detail, photorealistic e-commerce product photography, no text, no logo, no watermark",
     "dealer": {
       "price": 170,
@@ -1477,11 +1477,11 @@
     "price": 349,
     "mrp": 499,
     "stock": 242,
-    "rating": 4.0,
+    "rating": 4,
     "reviews": 2363,
     "warrantyMonths": 6,
     "active": true,
-    "imageUrl": "",
+    "imageUrl": "https://res.cloudinary.com/bm9iyjz9/image/upload/v1796205863/aquapure/products/aqp-auto-cut-off-pressure-switch.jpg",
     "imagePrompt": "Professional product photo of a white RO low pressure auto cut off switch with two push-fit ports and black wires, front three-quarter view, pure white seamless background, soft diffused studio lighting, sharp focus, high detail, photorealistic e-commerce product photography, no text, no logo, no watermark",
     "dealer": {
       "price": 240,
@@ -1504,11 +1504,11 @@
     "price": 1299,
     "mrp": 1899,
     "stock": 160,
-    "rating": 4.0,
+    "rating": 4,
     "reviews": 2030,
     "warrantyMonths": 6,
     "active": true,
-    "imageUrl": "",
+    "imageUrl": "https://res.cloudinary.com/bm9iyjz9/image/upload/v1796205867/aquapure/products/aqp-diy-service-kit.jpg",
     "imagePrompt": "Professional product photo of a water purifier service tool kit with filter housing spanner, teflon tape, spare O-rings and connectors laid out neatly, front three-quarter view, pure white seamless background, soft diffused studio lighting, sharp focus, high detail, photorealistic e-commerce product photography, no text, no logo, no watermark",
     "dealer": {
       "price": 910,

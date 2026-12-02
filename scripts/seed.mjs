@@ -5,9 +5,8 @@
  *   npm run seed -- --users-only
  */
 import { readFileSync } from 'node:fs';
-import { FieldValue } from 'firebase-admin/firestore';
 import { env } from '../automation/lib/env.mjs';
-import { admin } from '../automation/lib/firebase.mjs';
+import { admin, FieldValue } from '../automation/lib/firebase.mjs';
 
 const args = process.argv.slice(2);
 const doProducts = !args.includes('--users-only');

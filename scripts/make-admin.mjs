@@ -1,6 +1,5 @@
 /** Promotes an existing account to admin: npm run make-admin -- you@example.com */
-import { FieldValue } from 'firebase-admin/firestore';
-import { admin } from '../automation/lib/firebase.mjs';
+import { admin, FieldValue } from '../automation/lib/firebase.mjs';
 
 const email = process.argv[2];
 if (!email) throw new Error('Usage: npm run make-admin -- <email>');

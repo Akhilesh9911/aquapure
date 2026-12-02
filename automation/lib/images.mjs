@@ -18,7 +18,7 @@ const providers = {
         {
           method: 'POST',
           headers: { Authorization: `Bearer ${env('CLOUDFLARE_API_TOKEN')}`, 'Content-Type': 'application/json' },
-          body: JSON.stringify({ prompt, steps: 8, seed }),
+          body: JSON.stringify({ prompt, steps: 8 }),
         },
         { label: 'Cloudflare Workers AI' },
       );
